@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+:root {
+  /* Layered Dark Intelligence Surfaces */
+  --ax-bg-app: #080b10;
+  --ax-bg-workspace: #0b0f15;
+  --ax-bg-sidebar: #090c11;
+  --ax-surface-primary: #111720;
+  --ax-surface-secondary: #151d28;
+  --ax-surface-elevated: #192331;
+
+  /* Subtle Structural Borders */
+  --ax-border-subtle: #202a38;
+  --ax-border-standard: #283445;
+  --ax-border-active: #35465b;
+
+  /* AgentX Accents */
+  --ax-cyan: #49d5e6;
+  --ax-cyan-soft: #8be7f1;
+  --ax-teal-deep: #153740;
+  --ax-violet: #8c7bff;
+  --ax-violet-soft: #b1a5ff;
+
+  /* Semantic Status Colors */
+  --ax-success: #36c994;
+  --ax-caution: #e8b45a;
+  --ax-error: #f16d78;
+  --ax-info: #79a8ff;
+
+  /* Neutral Text Hierarchy */
+  --ax-text-primary: #edf3fc;
+  --ax-text-secondary: #9fb0c6;
+  --ax-text-muted: #6f8098;
+  --ax-text-disabled: #495668;
+
+  /* Typography */
+  --ax-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ax-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ax-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ax-duration-fast: 160ms;
+  --ax-duration-base: 220ms;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--ax-bg-app);
+    color: var(--ax-text-primary);
+    font-family: var(--ax-font-sans);
+    letter-spacing: 0.008em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--ax-cyan);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-tech {
+  font-family: var(--ax-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Strategic atmospheric surfaces (restrained, never overpowering) */
+.ax-hero-atmosphere {
+  background-color: #111720;
+  background-image:
+    radial-gradient(640px 260px at 88% -10%, rgba(73, 213, 230, 0.09), transparent 68%),
+    radial-gradient(520px 240px at 10% 115%, rgba(140, 123, 255, 0.07), transparent 68%),
+    linear-gradient(180deg, rgba(25, 35, 49, 0.42) 0%, rgba(17, 23, 32, 0.92) 100%);
+}
+
+.ax-kpi-highlight {
+  background-image: linear-gradient(
+    180deg,
+    rgba(21, 55, 64, 0.28) 0%,
+    rgba(17, 23, 32, 0.96) 58%
+  );
+}
+
+.ax-decision-commit {
+  background-image: linear-gradient(
+    135deg,
+    rgba(54, 201, 148, 0.1) 0%,
+    rgba(17, 23, 32, 0.96) 65%
+  );
+}
+
+.ax-decision-search {
+  background-image: linear-gradient(
+    135deg,
+    rgba(73, 213, 230, 0.1) 0%,
+    rgba(17, 23, 32, 0.96) 65%
+  );
+}
+
+.ax-decision-wait {
+  background-image: linear-gradient(
+    135deg,
+    rgba(232, 180, 90, 0.09) 0%,
+    rgba(17, 23, 32, 0.96) 65%
+  );
+}
+
+/* Compositor-only micro-animations */
+@keyframes ax-token-arrive {
+  0% {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ax-panel-enter {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ax-signal-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.9);
+  }
+}
+
+.animate-token-arrive {
+  animation: ax-token-arrive 180ms var(--ax-ease-out) both;
+}
+
+.animate-panel-enter {
+  animation: ax-panel-enter 210ms var(--ax-ease-out) both;
+}
+
+.animate-live-signal {
+  animation: ax-signal-pulse 1.8s ease-in-out infinite;
+}
+
+/* Sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ax-bg-workspace);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ax-border-standard);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ax-border-active);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-token-arrive,
+  .animate-panel-enter,
+  .animate-live-signal {
+    animation: none !important;
+    transition: none !important;
+  }
+}

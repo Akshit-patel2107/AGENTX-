@@ -1,0 +1,4 @@
+# AgentX — Anticipatory Commerce Intelligence (Competition Python Package)
+# Runtime: Python >= 3.10 (Standard Library Only — zero external dependencies required)
+# All core parsing, state tracking, search gating, safety guarding, calibration,
+# benchmarking, and robustness testing run deterministically offline.

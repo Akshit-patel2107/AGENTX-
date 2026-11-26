@@ -1,0 +1,1422 @@
+[
+  {
+    "id": "prod-001",
+    "sku": "RS-NK-001",
+    "name": "Nike Revolution 7 Road Runner",
+    "category": "Running Shoes",
+    "brand": "Nike",
+    "colour": "Black",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1899,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "lightweight",
+      "cushioned",
+      "breathable",
+      "road"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Responsive EVA midsole road running shoes built for daily tempo sessions."
+  },
+  {
+    "id": "prod-002",
+    "sku": "RS-NK-002",
+    "name": "Nike Downshifter 13 Tempo",
+    "category": "Running Shoes",
+    "brand": "Nike",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 2499,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "cushioned",
+      "marathon",
+      "mesh"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Supportive midfoot fit band with breathable mesh upper for long runs."
+  },
+  {
+    "id": "prod-003",
+    "sku": "RS-NK-003",
+    "name": "Nike Pegasus 41 Velocity",
+    "category": "Running Shoes",
+    "brand": "Nike",
+    "colour": "Blue",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 4899,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "reactx",
+      "pro",
+      "cushioned",
+      "comfortable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Dual Air Zoom units with responsive energy return for high-mileage runners."
+  },
+  {
+    "id": "prod-004",
+    "sku": "RS-AD-004",
+    "name": "Adidas Duramo SL Stride",
+    "category": "Running Shoes",
+    "brand": "Adidas",
+    "colour": "Black",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "price": 1749,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "lightmotion",
+      "budget",
+      "daily"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Featherlight Lightmotion cushioning designed for brisk pace changes."
+  },
+  {
+    "id": "prod-005",
+    "sku": "RS-AD-005",
+    "name": "Adidas Galaxy 7 Cloudfoam",
+    "category": "Running Shoes",
+    "brand": "Adidas",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1849,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "comfortable",
+      "cloudfoam",
+      "breathable"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Plush Cloudfoam midsole delivering soft impact absorption on urban asphalt."
+  },
+  {
+    "id": "prod-006",
+    "sku": "RS-AD-006",
+    "name": "Adidas Ultraboost Light Carbon",
+    "category": "Running Shoes",
+    "brand": "Adidas",
+    "colour": "Red",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 6499,
+    "rating": 4.9,
+    "inStock": true,
+    "tags": [
+      "boost",
+      "pro",
+      "comfortable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Engineered Primeknit upper paired with ultra-light energy-returning Boost."
+  },
+  {
+    "id": "prod-007",
+    "sku": "RS-PM-007",
+    "name": "Puma Velocity Nitro Lite",
+    "category": "Running Shoes",
+    "brand": "Puma",
+    "colour": "Black",
+    "sizes": [
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 2299,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "nitro",
+      "grip",
+      "daily"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Nitrogen-injected foam cushioning with PUMAGRIP high-traction rubber outsole."
+  },
+  {
+    "id": "prod-008",
+    "sku": "RS-PM-008",
+    "name": "Puma Softride Enzo Evo",
+    "category": "Running Shoes",
+    "brand": "Puma",
+    "colour": "White",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1699,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "comfortable",
+      "budget",
+      "soft"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Full-length Softride foam engineered for all-day standing and light jogging."
+  },
+  {
+    "id": "prod-009",
+    "sku": "RS-PM-009",
+    "name": "Puma Flyer Runner Mesh",
+    "category": "Running Shoes",
+    "brand": "Puma",
+    "colour": "Blue",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1599,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "breathable",
+      "budget",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Featherweight everyday runner with SoftFoam+ step-in comfort sockliner."
+  },
+  {
+    "id": "prod-010",
+    "sku": "RS-AS-010",
+    "name": "Asics Gel-Contend 9 Runner",
+    "category": "Running Shoes",
+    "brand": "Asics",
+    "colour": "Grey",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 2799,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "gel",
+      "stability",
+      "comfortable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Rearfoot GEL technology with Amplifoam cushioning for neutral pronation."
+  },
+  {
+    "id": "prod-011",
+    "sku": "RS-AS-011",
+    "name": "Asics Patriot 13 Road",
+    "category": "Running Shoes",
+    "brand": "Asics",
+    "colour": "Black",
+    "sizes": [
+      "8",
+      "10",
+      "11"
+    ],
+    "price": 2199,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "breathable",
+      "road",
+      "durable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Stitched toe reinforcement and airy engineered mesh for sustained training."
+  },
+  {
+    "id": "prod-012",
+    "sku": "RS-CM-012",
+    "name": "Campus Nitrofly Pro",
+    "category": "Running Shoes",
+    "brand": "Campus",
+    "colour": "Black",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "price": 1299,
+    "rating": 4.2,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "lightweight",
+      "daily"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Value-focused daily trainer with knit upper and dual-density outsole."
+  },
+  {
+    "id": "prod-013",
+    "sku": "RS-CM-013",
+    "name": "Campus First Sprint",
+    "category": "Running Shoes",
+    "brand": "Campus",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 1199,
+    "rating": 4.1,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "jogging"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Accessible cushioned jogging shoe with flexible traction grooves."
+  },
+  {
+    "id": "prod-014",
+    "sku": "RS-SK-014",
+    "name": "Skechers Go Run Elevate",
+    "category": "Running Shoes",
+    "brand": "Skechers",
+    "colour": "Navy",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 3499,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "comfortable",
+      "memory-foam",
+      "slip-on"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Air-Cooled Goga Mat insole paired with Ultra Go responsive midsole."
+  },
+  {
+    "id": "prod-015",
+    "sku": "RS-DC-015",
+    "name": "Decathlon Kalenji Run Active",
+    "category": "Running Shoes",
+    "brand": "Decathlon",
+    "colour": "Red",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1499,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "lightweight",
+      "shock-absorption"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "CS heel shock absorption designed for runners logging up to 20km weekly."
+  },
+  {
+    "id": "prod-016",
+    "sku": "RS-HR-016",
+    "name": "HRX Velocity Knit Runner",
+    "category": "Running Shoes",
+    "brand": "HRX",
+    "colour": "Green",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1649,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "breathable",
+      "budget",
+      "gym"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Flexible knit upper running shoe tuned for treadmill and track workouts."
+  },
+  {
+    "id": "prod-017",
+    "sku": "SN-NK-017",
+    "name": "Nike Court Vision Low",
+    "category": "Sneakers",
+    "brand": "Nike",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 3999,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "leather",
+      "classic",
+      "streetwear"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "80s basketball silhouette crafted with crisp synthetic leather overlays."
+  },
+  {
+    "id": "prod-018",
+    "sku": "SN-NK-018",
+    "name": "Nike Blazer Low Platform",
+    "category": "Sneakers",
+    "brand": "Nike",
+    "colour": "Black",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 4499,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "streetwear",
+      "minimal",
+      "durable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Low-profile herringbone outsole sneaker with timeless matte black finish."
+  },
+  {
+    "id": "prod-019",
+    "sku": "SN-AD-019",
+    "name": "Adidas Stan Smith Essential",
+    "category": "Sneakers",
+    "brand": "Adidas",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 4299,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "classic",
+      "minimal",
+      "leather"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Clean perforated 3-Stripes court sneaker with recycled upper construction."
+  },
+  {
+    "id": "prod-020",
+    "sku": "SN-AD-020",
+    "name": "Adidas Grand Court Base",
+    "category": "Sneakers",
+    "brand": "Adidas",
+    "colour": "Black",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 2399,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "casual",
+      "daily",
+      "comfortable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Heritage court-inspired sneaker with smooth upper and cushioned sockliner."
+  },
+  {
+    "id": "prod-021",
+    "sku": "SN-PM-021",
+    "name": "Puma Smash v2 Leather",
+    "category": "Sneakers",
+    "brand": "Puma",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1899,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "casual",
+      "minimal"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Tennis-inspired minimalist low-top sneaker with soft suede collar."
+  },
+  {
+    "id": "prod-022",
+    "sku": "SN-PM-022",
+    "name": "Puma Caven 2.0 Street",
+    "category": "Sneakers",
+    "brand": "Puma",
+    "colour": "Red",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 2799,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "retro",
+      "streetwear"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Stacked midsole retro sneaker with SoftFoam+ heel cushioning."
+  },
+  {
+    "id": "prod-023",
+    "sku": "SN-ZR-023",
+    "name": "Zara Minimalist Monochrome Low",
+    "category": "Sneakers",
+    "brand": "Zara",
+    "colour": "Beige",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 2999,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "minimal",
+      "editorial",
+      "casual"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Architectural clean-seam low-top sneaker with matte tonal sole."
+  },
+  {
+    "id": "prod-024",
+    "sku": "SN-HR-024",
+    "name": "HRX Urban Canvas Low",
+    "category": "Sneakers",
+    "brand": "HRX",
+    "colour": "Blue",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1399,
+    "rating": 4.2,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "canvas",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Breathable woven canvas everyday sneaker for campus and commute."
+  },
+  {
+    "id": "prod-025",
+    "sku": "JK-DC-025",
+    "name": "Decathlon Quechua Raincut Shell",
+    "category": "Jackets",
+    "brand": "Decathlon",
+    "colour": "Navy",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 1799,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "waterproof",
+      "windproof",
+      "travel",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "5000mm waterproof ripstop technical shell built for monsoon treks."
+  },
+  {
+    "id": "prod-026",
+    "sku": "JK-NK-026",
+    "name": "Nike Windrunner Repel Shield",
+    "category": "Jackets",
+    "brand": "Nike",
+    "colour": "Black",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 3899,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "waterproof",
+      "running",
+      "breathable"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "Water-repellent running windbreaker with back vent and packable pocket."
+  },
+  {
+    "id": "prod-027",
+    "sku": "JK-AD-027",
+    "name": "Adidas Terrex Multi Wind",
+    "category": "Jackets",
+    "brand": "Adidas",
+    "colour": "Blue",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "price": 3299,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "windproof",
+      "outdoor",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "WIND.RDY packable trail shell offering abrasion resistance and mobility."
+  },
+  {
+    "id": "prod-028",
+    "sku": "JK-WL-028",
+    "name": "Woodland Alpine Thermal Parka",
+    "category": "Jackets",
+    "brand": "Woodland",
+    "colour": "Green",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 4999,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "winter",
+      "warm",
+      "waterproof"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "Insulated cold-weather outer shell with storm flap and fleece collar."
+  },
+  {
+    "id": "prod-029",
+    "sku": "JK-PM-029",
+    "name": "Puma Essential Padded Bomber",
+    "category": "Jackets",
+    "brand": "Puma",
+    "colour": "Black",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 2599,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "warm",
+      "urban",
+      "casual"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "WarmCell thermal insulation bomber jacket tailored for cool evenings."
+  },
+  {
+    "id": "prod-030",
+    "sku": "JK-ZR-030",
+    "name": "Zara Technical Ripstop Overshirt",
+    "category": "Jackets",
+    "brand": "Zara",
+    "colour": "Grey",
+    "sizes": [
+      "M",
+      "L"
+    ],
+    "price": 3499,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "minimal",
+      "urban",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "Matte technical nylon overshirt with concealed magnetic placket."
+  },
+  {
+    "id": "prod-031",
+    "sku": "JK-HR-031",
+    "name": "HRX Active Track Windcheater",
+    "category": "Jackets",
+    "brand": "HRX",
+    "colour": "Red",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 1499,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "running",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "Featherweight training windcheater with reflective visibility trim."
+  },
+  {
+    "id": "prod-032",
+    "sku": "HP-SN-032",
+    "name": "Sony WH-CH720N Wireless ANC",
+    "category": "Headphones",
+    "brand": "Sony",
+    "colour": "Black",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 6999,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "anc",
+      "wireless",
+      "bluetooth",
+      "long-battery"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "Integrated Processor V1 active noise cancellation with 35-hour battery."
+  },
+  {
+    "id": "prod-033",
+    "sku": "HP-SN-033",
+    "name": "Sony WH-CH520 On-Ear Bluetooth",
+    "category": "Headphones",
+    "brand": "Sony",
+    "colour": "Blue",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 3499,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "wireless",
+      "lightweight",
+      "long-battery"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "50-hour wireless playback with DSEE sound restoration and multipoint."
+  },
+  {
+    "id": "prod-034",
+    "sku": "HP-BT-034",
+    "name": "boAt Rockerz 551 ANC Pro",
+    "category": "Headphones",
+    "brand": "boAt",
+    "colour": "Black",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 1999,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "anc",
+      "wireless",
+      "budget",
+      "bass"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "Hybrid 35dB active noise cancellation with ASAP fast charging."
+  },
+  {
+    "id": "prod-035",
+    "sku": "HP-BT-035",
+    "name": "boAt Nirvana 751 Studio",
+    "category": "Headphones",
+    "brand": "boAt",
+    "colour": "Silver",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 2999,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "anc",
+      "wireless",
+      "comfortable"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "40mm precision drivers with ambient transparency mode and plush earcups."
+  },
+  {
+    "id": "prod-036",
+    "sku": "HP-NS-036",
+    "name": "Noise Two Wireless Over-Ear",
+    "category": "Headphones",
+    "brand": "Noise",
+    "colour": "White",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 1499,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "wireless",
+      "budget",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "Dual pairing wireless headphones with low-latency mode and 50h runtime."
+  },
+  {
+    "id": "prod-037",
+    "sku": "HP-NS-037",
+    "name": "Noise Airwave Max 4 ANC",
+    "category": "Headphones",
+    "brand": "Noise",
+    "colour": "Grey",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 2499,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "anc",
+      "wireless",
+      "long-battery"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "70-hour endurance over-ear headphones with spatial audio tuning."
+  },
+  {
+    "id": "prod-038",
+    "sku": "BP-WC-038",
+    "name": "Wildcraft Wiki Transit 32L",
+    "category": "Backpacks",
+    "brand": "Wildcraft",
+    "colour": "Black",
+    "sizes": [
+      "32L"
+    ],
+    "price": 1699,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "laptop",
+      "waterproof",
+      "commute",
+      "budget"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Ballistic nylon commuter pack with suspended 16-inch laptop compartment."
+  },
+  {
+    "id": "prod-039",
+    "sku": "BP-WC-039",
+    "name": "Wildcraft Trailblazer 45L Pack",
+    "category": "Backpacks",
+    "brand": "Wildcraft",
+    "colour": "Blue",
+    "sizes": [
+      "45L"
+    ],
+    "price": 2899,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "travel",
+      "waterproof",
+      "trek"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Ergonomic load-distributing trekking backpack with rain cover."
+  },
+  {
+    "id": "prod-040",
+    "sku": "BP-DC-040",
+    "name": "Decathlon Quechua NH Escape 23L",
+    "category": "Backpacks",
+    "brand": "Decathlon",
+    "colour": "Black",
+    "sizes": [
+      "23L"
+    ],
+    "price": 1999,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "laptop",
+      "commute",
+      "travel",
+      "minimal"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Clamshell-opening urban commuter pack with 13 organized pockets."
+  },
+  {
+    "id": "prod-041",
+    "sku": "BP-NK-041",
+    "name": "Nike Brasilia Training 24L",
+    "category": "Backpacks",
+    "brand": "Nike",
+    "colour": "Grey",
+    "sizes": [
+      "24L"
+    ],
+    "price": 2199,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "gym",
+      "laptop",
+      "durable"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Densely woven polyester training pack with ventilated shoe compartment."
+  },
+  {
+    "id": "prod-042",
+    "sku": "BP-AD-042",
+    "name": "Adidas Classic Badge Tech Pack",
+    "category": "Backpacks",
+    "brand": "Adidas",
+    "colour": "Navy",
+    "sizes": [
+      "26L"
+    ],
+    "price": 1849,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "laptop",
+      "campus",
+      "budget"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Coated wipeable base backpack built for daily campus carry."
+  },
+  {
+    "id": "prod-043",
+    "sku": "BP-PM-043",
+    "name": "Puma Phase II Urban 22L",
+    "category": "Backpacks",
+    "brand": "Puma",
+    "colour": "Red",
+    "sizes": [
+      "22L"
+    ],
+    "price": 1299,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "lightweight",
+      "campus"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Compact streamlined everyday daypack with padded shoulder harness."
+  },
+  {
+    "id": "prod-044",
+    "sku": "SW-NS-044",
+    "name": "Noise ColorFit Pro 5 AMOLED",
+    "category": "Smartwatches",
+    "brand": "Noise",
+    "colour": "Black",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 2799,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "amoled",
+      "gps",
+      "fitness",
+      "waterproof"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "1.85-inch AMOLED display with functional crown and 100 sports modes."
+  },
+  {
+    "id": "prod-045",
+    "sku": "SW-BT-045",
+    "name": "boAt Wave Sigma 3 Pulse",
+    "category": "Smartwatches",
+    "brand": "boAt",
+    "colour": "Blue",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 1499,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "fitness",
+      "bluetooth"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "Turn-by-turn navigation smartwatch with SpO2 and heart rate telemetry."
+  },
+  {
+    "id": "prod-046",
+    "sku": "SW-NS-046",
+    "name": "Noise Halo Plus Metallic",
+    "category": "Smartwatches",
+    "brand": "Noise",
+    "colour": "Silver",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 3499,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "amoled",
+      "metal",
+      "minimal"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "Stainless steel bezel smartwatch with always-on AMOLED crystal face."
+  },
+  {
+    "id": "prod-047",
+    "sku": "FS-WL-047",
+    "name": "Woodland Executive Derby",
+    "category": "Formal Shoes",
+    "brand": "Woodland",
+    "colour": "Brown",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 3299,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "leather",
+      "office",
+      "durable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Full-grain matte leather derby shoe with cushioned anti-slip sole."
+  },
+  {
+    "id": "prod-048",
+    "sku": "FS-WL-048",
+    "name": "Woodland Classic Oxford Noir",
+    "category": "Formal Shoes",
+    "brand": "Woodland",
+    "colour": "Black",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 3599,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "leather",
+      "office",
+      "formal"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Sleek cap-toe black oxford finished with breathable leather lining."
+  },
+  {
+    "id": "prod-049",
+    "sku": "FS-ZR-049",
+    "name": "Zara Minimalist Leather Loafer",
+    "category": "Formal Shoes",
+    "brand": "Zara",
+    "colour": "Black",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 3999,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "leather",
+      "minimal",
+      "slip-on"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Architectural penny loafer crafted for formal and smart-casual attire."
+  },
+  {
+    "id": "prod-050",
+    "sku": "RS-NK-050",
+    "name": "Nike Quest 6 Marathon",
+    "category": "Running Shoes",
+    "brand": "Nike",
+    "colour": "Grey",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 3299,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "cushioned",
+      "marathon",
+      "road"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "High-stack foam midsole running shoe for consistent stability."
+  },
+  {
+    "id": "prod-051",
+    "sku": "RS-AD-051",
+    "name": "Adidas Runfalcon 5 Wide",
+    "category": "Running Shoes",
+    "brand": "Adidas",
+    "colour": "Navy",
+    "sizes": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "price": 2599,
+    "rating": 4.5,
+    "inStock": true,
+    "tags": [
+      "comfortable",
+      "wide",
+      "breathable"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Wide-fit breathable mesh runner built for comfortable all-day training."
+  },
+  {
+    "id": "prod-052",
+    "sku": "RS-PM-052",
+    "name": "Puma Electrify Nitro 3",
+    "category": "Running Shoes",
+    "brand": "Puma",
+    "colour": "Red",
+    "sizes": [
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 3799,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "nitro",
+      "responsive",
+      "road"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Dual-foam Nitro heel and Profoamlite forefoot for responsive cadence."
+  },
+  {
+    "id": "prod-053",
+    "sku": "RS-AS-053",
+    "name": "Asics Gel-Pulse 15 Cushion",
+    "category": "Running Shoes",
+    "brand": "Asics",
+    "colour": "Blue",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 4499,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "gel",
+      "comfortable",
+      "marathon"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Flytefoam cushioning with soft jacquard mesh upper for smooth transitions."
+  },
+  {
+    "id": "prod-054",
+    "sku": "RS-SK-054",
+    "name": "Skechers Max Cushioning Elite",
+    "category": "Running Shoes",
+    "brand": "Skechers",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 4199,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "comfortable",
+      "cushioned",
+      "recovery"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Ultra-plush rocker geometry midsole designed to minimize joint fatigue."
+  },
+  {
+    "id": "prod-055",
+    "sku": "SN-AD-055",
+    "name": "Adidas Samba OG Classic",
+    "category": "Sneakers",
+    "brand": "Adidas",
+    "colour": "White",
+    "sizes": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 5499,
+    "rating": 4.9,
+    "inStock": true,
+    "tags": [
+      "classic",
+      "suede",
+      "streetwear"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Iconic T-toe suede overlay sneaker with gum rubber low-profile sole."
+  },
+  {
+    "id": "prod-056",
+    "sku": "SN-PM-056",
+    "name": "Puma Palermo Terraces",
+    "category": "Sneakers",
+    "brand": "Puma",
+    "colour": "Green",
+    "sizes": [
+      "7",
+      "8",
+      "9"
+    ],
+    "price": 3899,
+    "rating": 4.6,
+    "inStock": true,
+    "tags": [
+      "retro",
+      "suede",
+      "streetwear"
+    ],
+    "imageUrl": "/src/assets/images/prod_white_sneaker_dark_1795672367641.jpg",
+    "description": "Archive terrace sneaker featuring soft suede upper and signature tab."
+  },
+  {
+    "id": "prod-057",
+    "sku": "JK-DC-057",
+    "name": "Decathlon Forclaz MT100 Down",
+    "category": "Jackets",
+    "brand": "Decathlon",
+    "colour": "Black",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 2999,
+    "rating": 4.8,
+    "inStock": true,
+    "tags": [
+      "winter",
+      "warm",
+      "packable",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "Compact 800-fill RDS down jacket engineered for temperatures down to -5°C."
+  },
+  {
+    "id": "prod-058",
+    "sku": "JK-NK-058",
+    "name": "Nike Therma-FIT Tech Fleece",
+    "category": "Jackets",
+    "brand": "Nike",
+    "colour": "Grey",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "price": 4299,
+    "rating": 4.7,
+    "inStock": true,
+    "tags": [
+      "warm",
+      "minimal",
+      "urban"
+    ],
+    "imageUrl": "/src/assets/images/prod_tech_jacket_dark_1795672369034.jpg",
+    "description": "Lightweight double-sided spacer fleece retaining heat without bulk."
+  },
+  {
+    "id": "prod-059",
+    "sku": "HP-SN-059",
+    "name": "Sony WH-1000XM5 Studio",
+    "category": "Headphones",
+    "brand": "Sony",
+    "colour": "Silver",
+    "sizes": [
+      "One Size"
+    ],
+    "price": 14999,
+    "rating": 4.9,
+    "inStock": true,
+    "tags": [
+      "anc",
+      "pro",
+      "wireless",
+      "studio"
+    ],
+    "imageUrl": "/src/assets/images/prod_headphones_dark_1795672369628.jpg",
+    "description": "Flagship multi-microphone noise cancelling headphones with precision drivers."
+  },
+  {
+    "id": "prod-060",
+    "sku": "BP-DC-060",
+    "name": "Decathlon Kipsta Essential 20L",
+    "category": "Backpacks",
+    "brand": "Decathlon",
+    "colour": "Navy",
+    "sizes": [
+      "20L"
+    ],
+    "price": 899,
+    "rating": 4.4,
+    "inStock": true,
+    "tags": [
+      "budget",
+      "gym",
+      "lightweight"
+    ],
+    "imageUrl": "/src/assets/images/prod_backpack_watch_dark_1795672369334.jpg",
+    "description": "Compact sports backpack with separate footwear pocket and side mesh."
+  },
+  {
+    "id": "prod-061",
+    "sku": "RS-HR-061",
+    "name": "HRX Alpha Trail Grip",
+    "category": "Running Shoes",
+    "brand": "HRX",
+    "colour": "Grey",
+    "sizes": [],
+    "price": 1949,
+    "rating": 4.3,
+    "inStock": true,
+    "tags": [
+      "trail",
+      "grip"
+    ],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "Lugged outsole trail runner awaiting size matrix synchronization."
+  },
+  {
+    "id": "prod-062",
+    "sku": "SN-CM-062",
+    "name": "Campus Street Vibe High",
+    "category": "Sneakers",
+    "brand": "Campus",
+    "colour": "Black",
+    "sizes": [
+      "8",
+      "9",
+      "10"
+    ],
+    "price": 1549,
+    "rating": 4.2,
+    "inStock": true,
+    "tags": [],
+    "imageUrl": "/src/assets/images/prod_running_shoe_dark_1795672365020.jpg",
+    "description": "High-top casual sneaker with padded ankle collar."
+  }
+]

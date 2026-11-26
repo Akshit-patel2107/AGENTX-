@@ -1,0 +1,6 @@
+{
+  "name": "AgentX — Anticipatory Commerce Intelligence",
+  "description": "Real-time streaming intent interpretation, search intelligence, and safe product commitment command center for AgentX Challenge at Techfest, IIT Bombay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

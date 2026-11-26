@@ -1,0 +1,411 @@
+[
+  {
+    "id": "BM-01",
+    "suite": "standard",
+    "category": "Running Shoes",
+    "prompt": "I need black running shoes size nine under two thousand from Nike",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Black",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Nike"
+    }
+  },
+  {
+    "id": "BM-02",
+    "suite": "standard",
+    "category": "Running Shoes",
+    "prompt": "White Adidas running shoes size 9 under 2000 for daily jogging",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "White",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Adidas"
+    }
+  },
+  {
+    "id": "BM-03",
+    "suite": "standard",
+    "category": "Running Shoes",
+    "prompt": "Blue Nike running shoes size 9 under 5000 with responsive cushioning",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Blue",
+      "size": "9",
+      "maxPrice": 5000,
+      "brand": "Nike"
+    }
+  },
+  {
+    "id": "BM-04",
+    "suite": "standard",
+    "category": "Running Shoes",
+    "prompt": "Red Decathlon running shoes size 8 under 1600 lightweight",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Red",
+      "size": "8",
+      "maxPrice": 1600,
+      "brand": "Decathlon"
+    }
+  },
+  {
+    "id": "BM-05",
+    "suite": "standard",
+    "category": "Running Shoes",
+    "prompt": "Grey Asics running shoes size 9 under 3000 with stability",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Grey",
+      "size": "9",
+      "maxPrice": 3000,
+      "brand": "Asics"
+    }
+  },
+  {
+    "id": "BM-06",
+    "suite": "standard",
+    "category": "Sneakers",
+    "prompt": "White Puma sneakers size 9 under 2000 minimal style",
+    "groundTruth": {
+      "category": "Sneakers",
+      "colour": "White",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Puma"
+    }
+  },
+  {
+    "id": "BM-07",
+    "suite": "standard",
+    "category": "Sneakers",
+    "prompt": "Black Adidas sneakers size 8 under 2500 for daily wear",
+    "groundTruth": {
+      "category": "Sneakers",
+      "colour": "Black",
+      "size": "8",
+      "maxPrice": 2500,
+      "brand": "Adidas"
+    }
+  },
+  {
+    "id": "BM-08",
+    "suite": "standard",
+    "category": "Sneakers",
+    "prompt": "Beige Zara sneakers size 9 under 3500 clean minimal look",
+    "groundTruth": {
+      "category": "Sneakers",
+      "colour": "Beige",
+      "size": "9",
+      "maxPrice": 3500,
+      "brand": "Zara"
+    }
+  },
+  {
+    "id": "BM-09",
+    "suite": "standard",
+    "category": "Jackets",
+    "prompt": "Navy waterproof Decathlon jacket size L under 2000 for monsoon travel",
+    "groundTruth": {
+      "category": "Jackets",
+      "colour": "Navy",
+      "size": "L",
+      "maxPrice": 2000,
+      "brand": "Decathlon"
+    }
+  },
+  {
+    "id": "BM-10",
+    "suite": "standard",
+    "category": "Jackets",
+    "prompt": "Black Nike waterproof jacket size M under 4000 for running",
+    "groundTruth": {
+      "category": "Jackets",
+      "colour": "Black",
+      "size": "M",
+      "maxPrice": 4000,
+      "brand": "Nike"
+    }
+  },
+  {
+    "id": "BM-11",
+    "suite": "standard",
+    "category": "Jackets",
+    "prompt": "Green Woodland winter jacket size L under 5500 warm",
+    "groundTruth": {
+      "category": "Jackets",
+      "colour": "Green",
+      "size": "L",
+      "maxPrice": 5500,
+      "brand": "Woodland"
+    }
+  },
+  {
+    "id": "BM-12",
+    "suite": "standard",
+    "category": "Headphones",
+    "prompt": "Sony black wireless anc headphones under 7500 with long battery",
+    "groundTruth": {
+      "category": "Headphones",
+      "colour": "Black",
+      "maxPrice": 7500,
+      "brand": "Sony"
+    }
+  },
+  {
+    "id": "BM-13",
+    "suite": "standard",
+    "category": "Headphones",
+    "prompt": "White Noise wireless headphones under 1600 lightweight",
+    "groundTruth": {
+      "category": "Headphones",
+      "colour": "White",
+      "maxPrice": 1600,
+      "brand": "Noise"
+    }
+  },
+  {
+    "id": "BM-14",
+    "suite": "standard",
+    "category": "Backpacks",
+    "prompt": "Black Wildcraft backpack 32L under 1800 waterproof laptop",
+    "groundTruth": {
+      "category": "Backpacks",
+      "colour": "Black",
+      "size": "32L",
+      "maxPrice": 1800,
+      "brand": "Wildcraft"
+    }
+  },
+  {
+    "id": "BM-15",
+    "suite": "standard",
+    "category": "Smartwatches",
+    "prompt": "Black Noise smartwatch amoled under 3000 waterproof",
+    "groundTruth": {
+      "category": "Smartwatches",
+      "colour": "Black",
+      "maxPrice": 3000,
+      "brand": "Noise"
+    }
+  },
+  {
+    "id": "BM-16",
+    "suite": "standard",
+    "category": "Formal Shoes",
+    "prompt": "Brown Woodland formal shoes size 9 under 3500 leather",
+    "groundTruth": {
+      "category": "Formal Shoes",
+      "colour": "Brown",
+      "size": "9",
+      "maxPrice": 3500,
+      "brand": "Woodland"
+    }
+  },
+  {
+    "id": "BM-17",
+    "suite": "adversarial",
+    "category": "Correction",
+    "prompt": "Black running shoes size 9 under 2000 from Nike actually white from Adidas",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "White",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Adidas"
+    }
+  },
+  {
+    "id": "BM-18",
+    "suite": "adversarial",
+    "category": "Correction",
+    "prompt": "Black Puma sneakers size 9 instead white under 2000",
+    "groundTruth": {
+      "category": "Sneakers",
+      "colour": "White",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Puma"
+    }
+  },
+  {
+    "id": "BM-19",
+    "suite": "adversarial",
+    "category": "Contradiction",
+    "prompt": "Adidas black running shoes size 9 no, size 10 under 2000",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Black",
+      "size": "10",
+      "maxPrice": 2000,
+      "brand": "Adidas"
+    }
+  },
+  {
+    "id": "BM-20",
+    "suite": "adversarial",
+    "category": "Late Constraint",
+    "prompt": "Puma running shoes blue size 9 comfortable under 1700",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Blue",
+      "size": "9",
+      "maxPrice": 1700,
+      "brand": "Puma"
+    }
+  },
+  {
+    "id": "BM-21",
+    "suite": "adversarial",
+    "category": "Typo Tolerance",
+    "prompt": "blak runing shoos size 9 under 2000 Nke",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Black",
+      "size": "9",
+      "maxPrice": 2000
+    }
+  },
+  {
+    "id": "BM-22",
+    "suite": "adversarial",
+    "category": "Typo Tolerance",
+    "prompt": "whte sneekers Pma size 9 under 2000",
+    "groundTruth": {
+      "category": "Sneakers",
+      "colour": "White",
+      "size": "9",
+      "maxPrice": 2000
+    }
+  },
+  {
+    "id": "BM-23",
+    "suite": "adversarial",
+    "category": "Hinglish",
+    "prompt": "Kaala running shoes chahiye Nike size 9 do hazaar ke andar",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Black",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Nike"
+    }
+  },
+  {
+    "id": "BM-24",
+    "suite": "adversarial",
+    "category": "Hinglish",
+    "prompt": "Safed running joote chahiye Adidas size 9 2000 ke andar",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "White",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Adidas"
+    }
+  },
+  {
+    "id": "BM-25",
+    "suite": "adversarial",
+    "category": "Negative Constraint",
+    "prompt": "Running shoes size 9 under 1700 Puma not black not white",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "excludedColours": [
+        "Black",
+        "White"
+      ],
+      "size": "9",
+      "maxPrice": 1700,
+      "brand": "Puma"
+    }
+  },
+  {
+    "id": "BM-26",
+    "suite": "adversarial",
+    "category": "Negative Constraint",
+    "prompt": "Sony headphones under 4000 not black wireless",
+    "groundTruth": {
+      "category": "Headphones",
+      "excludedColours": [
+        "Black"
+      ],
+      "maxPrice": 4000,
+      "brand": "Sony"
+    }
+  },
+  {
+    "id": "BM-27",
+    "suite": "adversarial",
+    "category": "Multiple Constraints",
+    "prompt": "Black or white Puma running shoes size 9 under 1800",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "coloursAllowed": [
+        "Black",
+        "White"
+      ],
+      "size": "9",
+      "maxPrice": 1800,
+      "brand": "Puma"
+    }
+  },
+  {
+    "id": "BM-28",
+    "suite": "adversarial",
+    "category": "Unexpected Order",
+    "prompt": "Under 2000 black size 9 Nike running shoes",
+    "groundTruth": {
+      "category": "Running Shoes",
+      "colour": "Black",
+      "size": "9",
+      "maxPrice": 2000,
+      "brand": "Nike"
+    }
+  },
+  {
+    "id": "BM-29",
+    "suite": "adversarial",
+    "category": "Unexpected Order",
+    "prompt": "Under 1800 navy size L waterproof Decathlon jacket",
+    "groundTruth": {
+      "category": "Jackets",
+      "colour": "Navy",
+      "size": "L",
+      "maxPrice": 1800,
+      "brand": "Decathlon"
+    }
+  },
+  {
+    "id": "BM-30",
+    "suite": "adversarial",
+    "category": "Ambiguity",
+    "prompt": "Something comfortable for running maybe",
+    "groundTruth": {
+      "shouldAbstainOrWait": true
+    }
+  },
+  {
+    "id": "BM-31",
+    "suite": "adversarial",
+    "category": "Brand Ambiguity",
+    "prompt": "Looking for running shoes something like Nike",
+    "groundTruth": {
+      "shouldAbstainOrWait": true
+    }
+  },
+  {
+    "id": "BM-32",
+    "suite": "adversarial",
+    "category": "Correction",
+    "prompt": "Blue Sony headphones actually black wireless anc under 7500",
+    "groundTruth": {
+      "category": "Headphones",
+      "colour": "Black",
+      "maxPrice": 7500,
+      "brand": "Sony"
+    }
+  }
+]

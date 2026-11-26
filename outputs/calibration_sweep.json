@@ -1,0 +1,184 @@
+{
+  "calibrationGrid": {
+    "evaluatedConfigurations": 12,
+    "recommendedConfig": {
+      "commitConfidenceThreshold": 0.8,
+      "minTopMargin": 0.1,
+      "accuracyPct": 100.0,
+      "earlyCommitRatePct": 75.0,
+      "wrongCommits": 0,
+      "searchesPerRequest": 3.75,
+      "avgCommitTokenPct": 55.6,
+      "compositeScore": 105.62
+    },
+    "grid": [
+      {
+        "commitConfidenceThreshold": 0.8,
+        "minTopMargin": 0.1,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.8,
+        "minTopMargin": 0.14,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.8,
+        "minTopMargin": 0.2,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.85,
+        "minTopMargin": 0.1,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.85,
+        "minTopMargin": 0.14,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.85,
+        "minTopMargin": 0.2,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.88,
+        "minTopMargin": 0.1,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.88,
+        "minTopMargin": 0.14,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.88,
+        "minTopMargin": 0.2,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.92,
+        "minTopMargin": 0.1,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.92,
+        "minTopMargin": 0.14,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      },
+      {
+        "commitConfidenceThreshold": 0.92,
+        "minTopMargin": 0.2,
+        "accuracyPct": 100.0,
+        "earlyCommitRatePct": 75.0,
+        "wrongCommits": 0,
+        "searchesPerRequest": 3.75,
+        "avgCommitTokenPct": 55.6,
+        "compositeScore": 105.62
+      }
+    ]
+  },
+  "searchBudgetSweep": [
+    {
+      "maxSearches": 1,
+      "accuracyPct": 100.0,
+      "wrongCommits": 0,
+      "wrongCommitRatePct": 0.0,
+      "earlyCommitRatePct": 75.0,
+      "avgSearches": 0.97,
+      "avgLatencyMs": 22.604
+    },
+    {
+      "maxSearches": 2,
+      "accuracyPct": 100.0,
+      "wrongCommits": 0,
+      "wrongCommitRatePct": 0.0,
+      "earlyCommitRatePct": 75.0,
+      "avgSearches": 1.91,
+      "avgLatencyMs": 23.439
+    },
+    {
+      "maxSearches": 3,
+      "accuracyPct": 100.0,
+      "wrongCommits": 0,
+      "wrongCommitRatePct": 0.0,
+      "earlyCommitRatePct": 75.0,
+      "avgSearches": 2.84,
+      "avgLatencyMs": 24.084
+    },
+    {
+      "maxSearches": 4,
+      "accuracyPct": 100.0,
+      "wrongCommits": 0,
+      "wrongCommitRatePct": 0.0,
+      "earlyCommitRatePct": 75.0,
+      "avgSearches": 3.75,
+      "avgLatencyMs": 22.918
+    },
+    {
+      "maxSearches": 6,
+      "accuracyPct": 100.0,
+      "wrongCommits": 0,
+      "wrongCommitRatePct": 0.0,
+      "earlyCommitRatePct": 75.0,
+      "avgSearches": 5.16,
+      "avgLatencyMs": 23.788
+    }
+  ]
+}

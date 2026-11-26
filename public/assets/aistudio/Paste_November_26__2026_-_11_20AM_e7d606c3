@@ -1,0 +1,2136 @@
+MASTER PROMPT — AGENTX
+
+WORLD-CLASS FUTURISTIC AI COMMAND CENTER · COMPLETE UI/UX TRANSFORMATION
+
+Act as an elite product design team consisting of:
+
+- A world-class UI/UX designer
+- A senior product designer from a top-tier technology company
+- A futuristic dashboard design specialist
+- A motion design engineer
+- A data visualization expert
+- A frontend architect
+- An AI product strategist
+- A human-computer interaction specialist
+- A design systems engineer
+
+Your task is to completely transform the existing AgentX web application into an extraordinarily polished, futuristic, premium, intelligent, competition-winning product experience.
+
+The project is being developed for AgentX Challenge – Anticipatory Commerce at Techfest, IIT Bombay.
+
+This is not a generic e-commerce website.
+
+This is an AI system capable of interpreting a shopper's intent as it unfolds word-by-word, anticipating product requirements, dynamically narrowing a catalogue, determining when it has enough confidence to act, searching intelligently, recovering from corrections, and making safe product commitments.
+
+The UI must communicate this intelligence visually.
+
+---
+
+1. THE DESIGN VISION
+
+Create a product experience that feels like a combination of:
+
+- A next-generation AI research laboratory
+- An autonomous intelligence command center
+- A sophisticated product intelligence platform
+- A premium enterprise AI software product
+- A live decision-making engine
+- A futuristic yet usable scientific instrument
+
+The interface should feel like software from the year 2030–2035, but it must remain practical, understandable, fast, and usable today.
+
+Do NOT create a website that resembles:
+
+- A generic SaaS dashboard
+- A template from a dashboard generator
+- A basic admin panel
+- A common AI chatbot interface
+- A generic purple-gradient AI website
+- A gaming dashboard filled with excessive glowing effects
+- A website filled with meaningless charts
+- A cyberpunk interface with excessive neon
+- A glassmorphism template with blur everywhere
+- A website where every card has rounded corners and a gradient
+
+The design must be distinctive, intelligently restrained, and highly memorable.
+
+The judges should immediately understand that AgentX is a real intelligent system, not just a visual prototype.
+
+---
+
+2. DESIGN PHILOSOPHY
+
+Every visual element must have a purpose.
+
+Every animation must communicate something.
+
+Every chart must represent real data.
+
+Every colour must communicate meaning.
+
+Every interaction must provide feedback.
+
+Every page must answer a specific question.
+
+Prioritize:
+
+1. Clarity
+2. Intelligent visual hierarchy
+3. Trust
+4. Precision
+5. Performance
+6. Real-time responsiveness
+7. Originality
+8. Accessibility
+9. Consistency
+10. Technical credibility
+
+The interface must be aesthetically extraordinary without sacrificing usability.
+
+---
+
+3. BRAND IDENTITY
+
+Product name
+
+AgentX
+
+Product descriptor
+
+Anticipatory Commerce Intelligence
+
+Brand personality
+
+- Intelligent
+- Predictive
+- Precise
+- Calm
+- Trustworthy
+- Analytical
+- Adaptive
+- Technologically advanced
+- Confident
+- Responsible
+
+Brand positioning
+
+"An AI that understands what you want before you finish asking."
+
+Alternative tagline for the command center:
+
+THINK BEFORE THE SEARCH. ACT BEFORE THE END.
+
+Supporting description:
+
+AgentX interprets streaming shopper intent, continuously evaluates product possibilities, and makes decisions at the earliest safe moment.
+
+Use typography and layout to create a strong identity. Do not depend on a logo alone.
+
+Design a distinctive AgentX wordmark using typographic treatment and a minimal geometric intelligence symbol. It may feature an abstract X, an intelligence node, a progressive signal, or a dynamic decision mark.
+
+Do not use childish AI logos, robot mascots, cartoon brains, or cliché artificial intelligence symbols.
+
+---
+
+4. COLOUR PSYCHOLOGY — COMPLETE DESIGN SYSTEM
+
+Build the colour system using human perception, product psychology, readability, and visual hierarchy.
+
+The application should feel calm, focused, premium, scientific, and intelligent.
+
+Primary theme: Deep Midnight Intelligence
+
+Use a dark interface as the primary theme.
+
+However, this must NOT become a completely black website.
+
+Create layers of deep navy, slate, and blue-black to create depth.
+
+Main background
+
+#080B12
+
+Purpose:
+
+- Establish focus
+- Reduce visual distractions
+- Create a premium technology atmosphere
+- Allow important signals to stand out
+
+Secondary background
+
+#0D121B
+
+Used for:
+
+- Sidebar
+- Navigation
+- Large application surfaces
+
+Elevated surfaces
+
+#111925
+
+Used for:
+
+- Main dashboard panels
+- Charts
+- Content sections
+- Simulation panels
+
+High elevation
+
+#172130
+
+Used for:
+
+- Active panels
+- Expanded interactions
+- Highlighted content
+
+Borders
+
+Use subtle, cool-toned borders.
+
+Default border:
+
+#243143
+
+Hover border:
+
+#34465E
+
+Avoid excessive borders.
+
+Use subtle changes in surface tone, spacing, and typography to separate content.
+
+---
+
+Primary accent — Intelligent cyan
+
+Primary accent:
+
+#45D6E8
+
+Use cyan to represent:
+
+- AI activity
+- Streaming analysis
+- Live system state
+- Selected controls
+- Interactive elements
+- Information flow
+- Active search
+- Intelligence-related signals
+
+Cyan should feel technical, clean, and focused.
+
+Do not use cyan for everything.
+
+Use it only when something is active or important.
+
+---
+
+Secondary accent — Electric blue
+
+#6488FF
+
+Use for:
+
+- Secondary intelligence
+- Benchmark visualizations
+- Data-series differentiation
+- Interactive chart elements
+- Navigation highlights where appropriate
+
+---
+
+Success — Signal green
+
+#40D6A0
+
+Use for:
+
+- Safe commitment
+- Verified results
+- Accuracy
+- Successful evaluation
+- Stable decisions
+- Completed tasks
+
+Success green must communicate that something is verified, not merely decorative.
+
+---
+
+Warning — Amber intelligence
+
+#F5B84B
+
+Use for:
+
+- Ambiguity
+- Uncertainty
+- Correction detected
+- Risk
+- Waiting for more information
+- Confidence below commit threshold
+
+---
+
+Error — Controlled coral
+
+#FF647C
+
+Use for:
+
+- Incorrect commitment
+- Failed parsing
+- Constraint conflict
+- Search failure
+- Validation error
+
+Never make error states look like decorative neon.
+
+---
+
+Neutral text palette
+
+Primary text:
+
+#EDF3FC
+
+Secondary text:
+
+#A3B1C5
+
+Muted text:
+
+#718198
+
+Disabled text:
+
+#4D5A6B
+
+Maintain excellent contrast.
+
+Small text must remain readable.
+
+Never use extremely low-contrast grey text to create an aesthetic.
+
+---
+
+5. VISUAL STYLE
+
+Create a highly polished visual language.
+
+Overall appearance
+
+- Dark premium interface
+- Precise grid system
+- Editorial typography
+- Generous spacing
+- Fine dividers
+- Restrained cyan accents
+- Subtle directional lighting
+- Depth through layering
+- Sharp data visualization
+- Carefully controlled motion
+- Beautifully designed empty states
+- Clear information hierarchy
+
+Avoid
+
+- Excessive blur
+- Excessive glass effects
+- Overly rounded cards
+- Too many gradients
+- Random floating decorations
+- Fake holograms
+- Random particles everywhere
+- Excessive glow
+- Massive typography everywhere
+- Constant animations
+- Unnecessary shadows
+- Decorative charts with no meaning
+
+Use 6–10px corner radii for most technical panels.
+
+Use slightly larger radii only for major modules.
+
+Buttons should feel engineered, not pill-shaped by default.
+
+---
+
+6. TYPOGRAPHY SYSTEM
+
+Use a modern combination of fonts.
+
+Preferred:
+
+- Inter for UI
+- Geist for interface and product typography
+- IBM Plex Mono for technical metadata
+- JetBrains Mono for logs, tokens, and debugging information
+
+If available, use:
+
+- Geist Sans
+- Geist Mono
+
+Typography should establish clear hierarchy.
+
+Hero heading
+
+Large, bold, highly readable.
+
+Page headings
+
+Medium-large with strong hierarchy.
+
+Panel headings
+
+Compact, medium weight.
+
+Technical information
+
+Monospaced font.
+
+Use monospaced fonts for:
+
+- Confidence values
+- Event IDs
+- Search latency
+- Token streams
+- Constraint values
+- System logs
+- Model states
+
+Never use monospaced typography for long paragraphs.
+
+Avoid tiny text.
+
+Every page should be readable at normal laptop viewing distances.
+
+---
+
+7. APPLICATION LAYOUT
+
+Build a sophisticated desktop-first application that is responsive on tablet and mobile.
+
+Use a persistent left navigation rail/sidebar.
+
+The main workspace should have:
+
+- Fixed navigation
+- Top command/header bar
+- Page title and subtitle
+- Main content region
+- Optional contextual right panel where genuinely useful
+
+Do not compress everything into a single dashboard page.
+
+Create distinct functional sections with clear purposes.
+
+---
+
+8. LEFT NAVIGATION
+
+Create a refined sidebar.
+
+Top:
+
+AgentX logo and wordmark
+
+Small subtitle:
+
+ANTICIPATORY INTELLIGENCE
+
+Navigation:
+
+OVERVIEW
+
+- Command Center
+
+INTELLIGENCE
+
+- Live Simulator
+- Decision Engine
+- Search Intelligence
+
+PERFORMANCE
+
+- Benchmark Arena
+- Evaluation Reports
+
+RESEARCH
+
+- Robustness Lab
+- Experiments
+- Catalogue Explorer
+
+SYSTEM
+
+- Agent Configuration
+- System Health
+- Documentation
+
+Sidebar should be collapsible.
+
+When collapsed, display icon-only navigation with polished tooltips.
+
+Highlight the active page with a restrained cyan marker and subtle surface highlight.
+
+Add subtle hover states.
+
+Avoid excessive sidebar decoration.
+
+---
+
+9. TOP COMMAND BAR
+
+Create a premium top bar with:
+
+Left:
+
+- Breadcrumb
+- Current page
+- Optional contextual label
+
+Right:
+
+- System status
+- Current experiment/session identifier
+- Live/Offline indicator
+- Settings
+- User/profile icon if required
+
+System status:
+
+AGENT OPERATIONAL
+
+Show a subtle animated signal indicator only when the backend actually reports the agent as operational.
+
+Never fake real system health.
+
+If the backend is unavailable, show:
+
+DEMO MODE
+
+or
+
+BACKEND DISCONNECTED
+
+Do not falsely display operational status.
+
+---
+
+10. PAGE ONE — COMMAND CENTER
+
+This is the first screen judges see.
+
+It must immediately establish the quality of AgentX.
+
+The page should feel like a real autonomous intelligence command center.
+
+Hero section
+
+Title:
+
+Anticipatory Commerce Intelligence
+
+Subtitle:
+
+"AgentX interprets intent as it arrives, evaluates the product space in real time, and commits only when the decision is safe."
+
+Include a primary action:
+
+Launch Live Simulation
+
+Secondary action:
+
+View Benchmark Results
+
+Create a visually impressive but restrained hero visualization representing the intelligence engine.
+
+Possible visual:
+
+A live intent signal moving through three stages:
+
+INPUT STREAM → INTENT ENGINE → PRODUCT SPACE → DECISION
+
+The visualization must be functional or clearly represent real system architecture.
+
+Do not create meaningless animated circles.
+
+---
+
+Primary KPI row
+
+Display four to six high-value metrics.
+
+Possible metrics:
+
+- Early Commit Rate
+- Accuracy
+- Wrong Commits
+- Average Decision Time
+- Searches per Request
+- Search Efficiency
+
+Metrics must be connected to actual evaluation data.
+
+If evaluation has not been run, display:
+
+— NOT EVALUATED
+
+Do not invent impressive statistics.
+
+Each KPI should have:
+
+- Label
+- Actual value
+- Small explanatory text
+- Comparison with baseline if available
+- Trend visualization only if historical data exists
+
+Examples:
+
+ACCURACY
+
+98.2%
+
+vs baseline
+
++X percentage points
+
+EARLY DECISIONS
+
+Actual measured %
+
+WRONG COMMITS
+
+Actual count
+
+SEARCH EFFICIENCY
+
+Actual average
+
+Make zero wrong commits visually significant, but do not claim zero unless verified.
+
+---
+
+Intelligence activity panel
+
+Show the most recent AgentX activity.
+
+Example events:
+
+- New token received
+- Constraint extracted
+- Candidate space updated
+- Search skipped
+- Search triggered
+- Correction detected
+- Decision delayed
+- Commit authorized
+
+Use a live event timeline.
+
+Each event should include:
+
+- Timestamp
+- Event type
+- Short description
+- Relevant slot
+- Optional latency
+
+The timeline should update only from real events or a clearly labeled demo simulation.
+
+---
+
+Decision overview
+
+Create a panel showing the latest decision:
+
+Current state:
+
+WAITING FOR INTENT
+
+or
+
+SEARCHING
+
+or
+
+COMMIT AUTHORIZED
+
+Display:
+
+- Current intent
+- Constraints discovered
+- Candidate count
+- Confidence or uncertainty, if supported
+- Decision explanation
+- Why the agent is waiting or committing
+
+Use intelligent status colors.
+
+---
+
+11. PAGE TWO — LIVE ANTICIPATION SIMULATOR
+
+This is the MOST IMPORTANT page in the application.
+
+It should become the centerpiece of the presentation.
+
+Create a high-quality live simulation environment where judges can type a shopper's request word by word and watch AgentX work.
+
+The experience should be dramatically better than a standard text input box.
+
+Layout
+
+Three primary zones.
+
+LEFT:
+
+Live shopper input
+
+CENTER:
+
+Intent and decision intelligence
+
+RIGHT:
+
+Product candidate space
+
+A bottom timeline may span the workspace.
+
+---
+
+A. LIVE INPUT PANEL
+
+Title:
+
+SHOPPER INTENT STREAM
+
+Allow:
+
+- Live typing
+- Word-by-word playback
+- Manual token stepping
+- Pause
+- Resume
+- Reset
+- Replay
+- Correction insertion
+
+Show the shopper's words arriving progressively.
+
+Example:
+
+"I need black running shoes size nine under two thousand"
+
+Animate words into the stream as they arrive.
+
+Use a small cyan signal when a new token arrives.
+
+The current token should be highlighted.
+
+Previously received tokens should remain visible but subdued.
+
+Display:
+
+TOKEN 06/09
+
+STREAM STATUS: ACTIVE
+
+Provide a token speed control.
+
+Use a slider to adjust playback speed.
+
+Allow a user to paste a complete sentence and convert it into a word-by-word simulation.
+
+Add preset scenarios:
+
+- Simple request
+- Late budget
+- Colour correction
+- Size correction
+- Ambiguous intent
+- Brand constraint
+- Hinglish request
+
+Each preset should be selectable without clutter.
+
+---
+
+B. INTENT INTERPRETATION PANEL
+
+Title:
+
+LIVE INTENT EXTRACTION
+
+Show detected constraints as structured slots.
+
+Slots:
+
+CATEGORY
+
+COLOUR
+
+SIZE
+
+BUDGET
+
+BRAND
+
+OTHER CONSTRAINTS
+
+Each slot should have:
+
+- Slot name
+- Current extracted value
+- Status
+- Extraction confidence if available
+- Whether it is user-confirmed or inferred
+- Time/token when detected
+
+Example:
+
+CATEGORY
+Running Shoes
+CONFIRMED
+
+COLOUR
+Black
+CONFIRMED
+
+SIZE
+9
+CONFIRMED
+
+BUDGET
+₹2,000
+CONFIRMED
+
+BRAND
+Unspecified
+
+Visual states:
+
+- Unknown
+- Detected
+- Confirmed
+- Updated
+- Conflicting
+- Removed
+
+When a new constraint is extracted, animate the relevant slot gently.
+
+When a correction occurs, show the previous value crossed out or replaced in a clean way.
+
+For example:
+
+BLACK → WHITE
+
+Display a correction event:
+
+CORRECTION DETECTED
+
+COLOUR UPDATED
+
+The animation should visually communicate state change without causing confusion.
+
+Never treat an inferred future constraint as user-confirmed.
+
+---
+
+C. CANDIDATE SPACE VISUALIZATION
+
+Title:
+
+PRODUCT SEARCH SPACE
+
+Show the catalogue candidate set dynamically shrinking.
+
+Example:
+
+1,000 PRODUCTS
+
+↓
+
+642 MATCHING
+
+↓
+
+187 MATCHING
+
+↓
+
+24 MATCHING
+
+↓
+
+3 MATCHING
+
+Represent candidate reduction through a horizontal shrinking bar, layered population visualization, or a clean analytical graphic.
+
+Use actual candidate counts from the engine.
+
+The graphic should clearly communicate:
+
+- Initial product space
+- Current candidate space
+- Percentage eliminated
+- Search operations
+- Current matching products
+
+When constraints change, update the candidate count immediately.
+
+If a correction increases the candidate set, allow the visualization to expand and explicitly show:
+
+CANDIDATE SPACE REBUILT
+
+This is important because corrections may invalidate previously applied constraints.
+
+Do not assume candidate sets are always monotonically decreasing.
+
+---
+
+D. DECISION INTELLIGENCE PANEL
+
+Title:
+
+DECISION GATE
+
+Show a large, beautifully designed current state.
+
+Possible states:
+
+WAIT
+
+Reason:
+
+More shopper intent is required to make a safe decision.
+
+SEARCH
+
+Reason:
+
+A search may reduce uncertainty or materially improve the decision.
+
+COMMIT
+
+Reason:
+
+The decision policy has determined that committing is safe under the current system rules.
+
+The current state should be visually dominant.
+
+Create a state transition animation.
+
+WAIT → SEARCH → WAIT → COMMIT
+
+But only animate transitions that actually happen.
+
+Display:
+
+Decision
+
+State
+
+Reason
+
+Candidate count
+
+Relevant uncertainty/risk signals
+
+Current constraints
+
+Search status
+
+Commit eligibility
+
+Add a panel:
+
+WHY THIS DECISION?
+
+Show a concise, human-readable explanation generated from the actual decision logic.
+
+Examples:
+
+- "The category is still ambiguous. Waiting avoids a premature commitment."
+- "A new budget constraint materially changed the candidate set. Search updated."
+- "A correction was detected. Previous decision stability was reset."
+- "Only one eligible candidate remains under the active constraints."
+- "A unique candidate exists, but the commit guard has not yet approved execution."
+
+These are examples only.
+
+Use the actual logic and actual state.
+
+---
+
+E. PRODUCT CANDIDATE CARDS
+
+Display matching products.
+
+Cards should contain:
+
+- Product image
+- Name
+- Brand
+- Price
+- Colour
+- Size where available
+- Match status
+- Matching constraints
+- Missing/unknown constraints
+
+Highlight why the product matches.
+
+Do not use generic fake products if a real catalogue is connected.
+
+Use actual catalogue data.
+
+Cards should have clean, compact design.
+
+Use a refined product grid.
+
+Avoid massive ecommerce cards.
+
+---
+
+F. LIVE DECISION TIMELINE
+
+At the bottom:
+
+Show the chronological sequence of the agent's reasoning actions.
+
+Example:
+
+00:00.120 — TOKEN RECEIVED — "black"
+
+00:00.180 — COLOUR CONSTRAINT EXTRACTED
+
+00:00.200 — CANDIDATE SET UPDATED — 1000 → 320
+
+00:00.240 — SEARCH POLICY — SKIP SEARCH
+
+00:00.360 — TOKEN RECEIVED — "shoes"
+
+00:00.410 — CATEGORY EXTRACTED
+
+00:00.450 — CANDIDATE SET UPDATED — 320 → 78
+
+00:00.470 — DECISION POLICY — WAIT
+
+Timeline should support:
+
+- Auto-scroll
+- Pause
+- Filtering
+- Event categories
+- Export where supported
+
+Make it look like a professional AI debugging and observability tool.
+
+---
+
+12. PAGE THREE — BENCHMARK ARENA
+
+This page is crucial for judges.
+
+Create a serious performance comparison environment.
+
+Title:
+
+Benchmark Arena
+
+Subtitle:
+
+"Measure the intelligence. Prove the advantage."
+
+Compare AgentX against the provided baseline.
+
+Use the exact baseline defined in the competition starter kit.
+
+Do not create a fake baseline.
+
+Benchmark scorecards
+
+Show:
+
+- Baseline performance
+- AgentX performance
+- Improvement
+- Evaluation set size
+- Wrong commits
+- Accuracy
+- Earliness
+- Searches per request
+- Wasted searches
+- Processing latency
+
+All data must come from evaluation runs.
+
+---
+
+COMPARISON CHARTS
+
+Create clean charts.
+
+Chart 1
+
+Accuracy comparison
+
+Baseline vs AgentX
+
+Chart 2
+
+Earliness comparison
+
+Baseline vs AgentX
+
+Chart 3
+
+Wrong commit comparison
+
+Chart 4
+
+Search efficiency
+
+Chart 5
+
+Decision timing distribution
+
+Chart 6
+
+Accuracy vs earliness trade-off
+
+Use charts that actually explain system performance.
+
+Avoid unnecessary donut charts.
+
+Use bar charts, line charts, distributions, and scatter plots where appropriate.
+
+Chart interactions:
+
+- Hover values
+- Dataset selection
+- Tooltips
+- Zoom where appropriate
+- Clear legends
+- Responsive sizing
+
+---
+
+SCORECARD
+
+Display official evaluation categories where relevant.
+
+Make it clear which metrics are:
+
+- Official evaluation metrics
+- Internal development metrics
+- Experimental metrics
+
+Do not confuse the competition scoring rubric with the algorithm's measured benchmark metrics.
+
+Include a section:
+
+WHAT IMPROVED?
+
+Automatically summarize measurable differences between baseline and AgentX.
+
+Example:
+
+- AgentX committed earlier in X% of cases.
+- Accuracy changed by X percentage points.
+- Wrong commits changed by X.
+- Search calls were reduced by X%.
+
+Only generate statements backed by actual evaluation results.
+
+---
+
+13. PAGE FOUR — ROBUSTNESS LAB
+
+Title:
+
+Adversarial Intent Lab
+
+This section tests whether AgentX can handle difficult shopper requests.
+
+Create an interactive testing environment.
+
+Categories:
+
+CORRECTIONS
+
+Example:
+
+"Black shoes... actually white shoes"
+
+LATE CONSTRAINTS
+
+Example:
+
+"Running shoes... size 9... under 2000"
+
+AMBIGUITY
+
+Example:
+
+"Something comfortable for running"
+
+TYPO TOLERANCE
+
+Example:
+
+"blak runing shoos"
+
+BRAND AMBIGUITY
+
+Example:
+
+"Something like Nike"
+
+NEGATIVE CONSTRAINTS
+
+Example:
+
+"Not black"
+
+MULTIPLE CONSTRAINTS
+
+Example:
+
+"Black or white"
+
+HINGLISH / CODE-MIX
+
+Example:
+
+"Black shoes chahiye size 9"
+
+CONTRADICTIONS
+
+Example:
+
+"Size 9... no, size 10"
+
+UNEXPECTED ORDER
+
+Example:
+
+"Under 2000... black... size 9... running shoes"
+
+Each category must have:
+
+- Test count
+- Pass rate
+- Failure rate
+- Wrong commits
+- Average decision time
+- Example failures
+
+Allow running each test individually.
+
+Allow running all robustness tests.
+
+Provide a beautiful test-results table.
+
+Status:
+
+PASS
+
+FAIL
+
+WARNING
+
+NOT RUN
+
+Make failures visually understandable.
+
+Clicking a failed test should show:
+
+- Original request
+- Token sequence
+- Parsed constraints
+- Candidate progression
+- Decision sequence
+- Expected result
+- Actual result
+- Root cause
+- Suggested fix
+
+Do not make the robustness dashboard look like a basic software test runner.
+
+Make it an AI behavioral analysis environment.
+
+---
+
+14. PAGE FIVE — SEARCH INTELLIGENCE
+
+Title:
+
+Search Intelligence
+
+This page visualizes how the agent decides whether a search is worthwhile.
+
+The central concept:
+
+SEARCH SHOULD HAVE A PURPOSE.
+
+Display:
+
+- Search calls
+- Searches skipped
+- Search budget
+- Cache hits
+- Cache misses
+- Average search latency
+- Search result count
+- Search value
+- Search information gain if measured
+- Wasted searches
+
+Create a search activity visualization.
+
+Use a timeline showing:
+
+REQUEST
+
+↓
+
+CONSTRAINT UPDATE
+
+↓
+
+SEARCH EVALUATION
+
+↓
+
+SEARCH / SKIP
+
+↓
+
+RESULT
+
+Use a subtle animated signal during real searches.
+
+Show a clearly explained search decision.
+
+Example:
+
+SEARCH SKIPPED
+
+Reason:
+
+"The current constraint update did not justify another catalogue query."
+
+Or:
+
+SEARCH EXECUTED
+
+Reason:
+
+"The new category constraint materially changed the candidate set."
+
+These explanations must come from the actual search policy, not hardcoded fake intelligence.
+
+Include a search budget control if the engine supports it.
+
+Allow experiments comparing different search budgets.
+
+---
+
+15. PAGE SIX — AGENT LAB
+
+Title:
+
+Agent Configuration Lab
+
+This is where the user can adjust AgentX.
+
+Create an advanced but understandable configuration environment.
+
+Possible configuration sections:
+
+Parser
+
+- Strictness
+- Fuzzy matching threshold
+- Typo tolerance
+- Language normalization
+- Ambiguity policy
+
+Decision Policy
+
+- Commit threshold, if applicable
+- Minimum stability period
+- Correction lockout
+- Safety guardrails
+
+Search Policy
+
+- Maximum searches
+- Search triggering strategy
+- Caching
+- Search budget
+
+Calibration
+
+- Confidence calibration
+- Threshold experiments
+- Calibration version
+
+Experimental Parameters
+
+Provide:
+
+- Sliders
+- Toggles
+- Numeric fields
+- Tooltips
+- Reset to defaults
+
+However:
+
+Only expose parameters that actually exist in the backend.
+
+Never create UI controls that pretend to change the algorithm but have no effect.
+
+Every configuration should be saved with:
+
+- Experiment name
+- Configuration ID
+- Timestamp
+- Parameter values
+
+Add:
+
+RUN EXPERIMENT
+
+SAVE CONFIGURATION
+
+RESET TO DEFAULTS
+
+---
+
+16. PAGE SEVEN — EXPERIMENT VAULT
+
+Title:
+
+Experiment Vault
+
+Create a professional environment for saving and comparing AgentX versions.
+
+Each experiment card or row should contain:
+
+- Experiment name
+- Version
+- Dataset
+- Configuration
+- Date
+- Accuracy
+- Earliness
+- Wrong commits
+- Search metrics
+- Status
+
+Allow:
+
+- View results
+- Compare experiments
+- Duplicate experiment
+- Restore configuration
+- Export results
+
+Create a version comparison interface.
+
+The goal is to prevent the team from losing a better version of AgentX during experimentation.
+
+---
+
+17. PAGE EIGHT — CATALOGUE EXPLORER
+
+Title:
+
+Product Intelligence Database
+
+Display the product catalogue.
+
+Features:
+
+- Search products
+- Filter by category
+- Filter by colour
+- Filter by brand
+- Filter by size
+- Filter by price
+- Inspect product details
+
+Display catalogue quality information:
+
+- Total products
+- Categories
+- Unique brands
+- Missing fields
+- Duplicate products
+- Invalid prices
+- Attribute coverage
+
+Create an attractive catalogue visualization.
+
+Do not make this page look like a generic spreadsheet.
+
+Provide a compact, professional product inspection view.
+
+---
+
+18. PAGE NINE — SYSTEM HEALTH
+
+Title:
+
+System Observability
+
+Display actual system metrics if available.
+
+- Backend status
+- API latency
+- Search latency
+- Parser latency
+- Evaluation latency
+- Memory usage, if available
+- Errors
+- Recent failures
+- Service availability
+
+Create a clean system health layout.
+
+If any metric is unavailable, clearly display:
+
+NOT AVAILABLE
+
+Do not fabricate uptime or infrastructure information.
+
+---
+
+19. MOTION DESIGN — THE INTERFACE SHOULD FEEL ALIVE
+
+Animation is extremely important, but it must be intentional.
+
+Build a premium motion system.
+
+Animation philosophy
+
+Motion should communicate:
+
+- Arrival
+- Change
+- Intelligence
+- State transitions
+- Progress
+- Confirmation
+- Uncertainty
+- Completion
+
+Motion must never distract from reading.
+
+---
+
+Page transitions
+
+Use subtle transitions.
+
+- 150–250ms
+- Smooth fade and slight movement
+- No excessive zoom
+- No dramatic cinematic transition on every navigation
+
+---
+
+Hover states
+
+Buttons:
+
+- Subtle background change
+- Border transition
+- Tiny elevation
+- Smooth 120–180ms
+
+Cards:
+
+- Border highlight
+- Slight surface elevation
+- No excessive scaling
+
+Navigation:
+
+- Smooth active indicator
+- Clear active state
+
+---
+
+Token arrival animation
+
+When a new word arrives:
+
+- Fade in
+- Move upward 4–8px
+- Highlight the token briefly
+- Return to normal state
+
+Do not flash the whole screen.
+
+---
+
+Constraint extraction animation
+
+When a constraint is detected:
+
+- Slot value fades in
+- Tiny indicator appears
+- Status updates
+- A brief highlight fades away
+
+---
+
+Candidate reduction animation
+
+When the candidate set decreases:
+
+- Animate the value transition
+- Animate the visual representation
+- Show the difference
+
+Example:
+
+1000 → 320
+
+The change should be immediately understandable.
+
+---
+
+Commit animation
+
+When AgentX commits:
+
+Use a carefully controlled confirmation sequence.
+
+- Decision panel changes state
+- Green status indicator activates
+- Product card becomes highlighted
+- Small confirmation animation
+- Commit explanation appears
+
+Do not use huge fireworks.
+
+Do not use confetti.
+
+The commit should feel precise and scientifically justified.
+
+---
+
+Correction animation
+
+When the user corrects an earlier constraint:
+
+- Show correction event
+- Replace old slot value
+- Briefly display the previous value
+- Recalculate candidates
+- Reset the decision status if required
+- Display the new state
+
+Corrections must be visually distinct from normal token arrival.
+
+---
+
+Background motion
+
+Optional:
+
+A very subtle animated background grid, signal, or gradient shift.
+
+Opacity should be extremely low.
+
+It should not interfere with charts or text.
+
+The background must never consume significant CPU/GPU resources.
+
+---
+
+20. MICROINTERACTIONS
+
+Create high-quality microinteractions throughout.
+
+Examples:
+
+- Copy button feedback
+- Search loading state
+- Search success state
+- Tooltip
+- Slider feedback
+- Toggle state
+- Dropdown opening
+- Expand/collapse
+- Empty state
+- Error state
+- Retry state
+- Data refresh state
+- Confirmation modal
+
+Every interaction must feel polished.
+
+Avoid inert controls.
+
+Every visible button must perform an action or be clearly disabled.
+
+---
+
+21. ICONOGRAPHY
+
+Use a consistent professional icon system.
+
+Prefer Lucide icons.
+
+Icons should:
+
+- Have consistent stroke
+- Have consistent size
+- Be aligned with text
+- Avoid unnecessary decoration
+
+Do not use random emojis in the main interface.
+
+Do not mix multiple icon styles.
+
+Use icons only where they improve recognition.
+
+---
+
+22. DATA VISUALIZATION DESIGN
+
+Charts should look like they belong to an advanced intelligence platform.
+
+Use:
+
+- Thin grid lines
+- Restrained cyan/blue/green accents
+- Clear labels
+- Legible values
+- Good spacing
+- Tooltips
+- Responsive sizing
+- Clean legends
+
+Avoid:
+
+- Rainbow charts
+- Too many colours
+- Excessive gradients
+- Decorative 3D charts
+- Misleading scales
+- Fake live data
+- Chart junk
+
+Charts must represent actual data.
+
+When there is no data, create beautiful empty states that explain how to populate the chart.
+
+---
+
+23. EMPTY STATES
+
+Empty states are important.
+
+If no evaluation has been run:
+
+Display:
+
+No benchmark data yet
+
+"Run an evaluation to compare AgentX against the baseline and unlock performance insights."
+
+Button:
+
+RUN FIRST EVALUATION
+
+If no experiment exists:
+
+"Your experiment history will appear here."
+
+If catalogue data is missing:
+
+"Catalogue data is not connected."
+
+Do not show fake data to make empty pages look populated.
+
+---
+
+24. RESPONSIVE DESIGN
+
+The application must work on:
+
+- Large desktop monitors
+- Laptops
+- Tablets
+- Mobile phones
+
+Desktop:
+
+Full multi-panel layout.
+
+Laptop:
+
+Compact panels and reduced sidebar width.
+
+Tablet:
+
+Stack panels and make the sidebar collapsible.
+
+Mobile:
+
+Use a compact navigation system.
+
+Prioritize:
+
+- Live input
+- Intent slots
+- Decision state
+- Candidate results
+
+Avoid horizontally overflowing tables.
+
+Create responsive chart sizing.
+
+Touch targets must be large enough.
+
+---
+
+25. ACCESSIBILITY
+
+Implement:
+
+- Keyboard navigation
+- Focus indicators
+- Screen-reader labels
+- Reduced motion support
+- Sufficient contrast
+- Accessible controls
+- Semantic headings
+- Accessible tooltips
+
+Respect prefers-reduced-motion.
+
+If a user disables motion, remove unnecessary animations while preserving functional state feedback.
+
+---
+
+26. PERFORMANCE
+
+The UI must remain fast.
+
+Avoid:
+
+- Heavy animation libraries unless already installed and justified
+- Continuous expensive re-renders
+- Excessive blur effects
+- Large background videos
+- Excessive particle systems
+- Unnecessary polling
+- Duplicate API requests
+
+Keep animations GPU-friendly.
+
+Use transform and opacity where possible.
+
+Make the dashboard responsive without sacrificing performance.
+
+---
+
+27. TECHNICAL IMPLEMENTATION REQUIREMENTS
+
+Before modifying anything:
+
+1. Inspect the entire existing project.
+2. Identify its framework.
+3. Identify the existing backend.
+4. Identify existing API endpoints.
+5. Identify working features.
+6. Identify existing components.
+7. Identify the current data flow.
+8. Identify existing charts and libraries.
+9. Identify existing state-management.
+10. Identify current errors.
+
+Do not rebuild the entire application blindly.
+
+Preserve all working functionality.
+
+Do not remove the AgentX algorithm.
+
+Do not rewrite the Python agent unnecessarily.
+
+Do not change evaluation logic to make metrics look better.
+
+Do not replace real data with demo data.
+
+Do not create fake benchmark results.
+
+Do not break existing APIs.
+
+Do not introduce unnecessary dependencies.
+
+If the project is already React-based, continue with its existing React architecture.
+
+Use reusable components.
+
+Build a consistent design system.
+
+---
+
+28. COMPONENT ARCHITECTURE
+
+Build reusable UI components for:
+
+- Sidebar
+- Top navigation
+- Page header
+- KPI card
+- Status indicator
+- Decision panel
+- Constraint slot
+- Candidate visualization
+- Product card
+- Event timeline
+- Benchmark chart
+- Search activity
+- Configuration control
+- Modal
+- Tooltip
+- Empty state
+- Loading state
+- Error state
+
+Use consistent spacing, typography, colours, borders, and states.
+
+Do not create separate inconsistent styling for every page.
+
+---
+
+29. DESIGN SYSTEM VARIABLES
+
+Create centralized theme variables for:
+
+- Backgrounds
+- Surfaces
+- Borders
+- Text
+- Accent colours
+- Status colours
+- Spacing
+- Typography
+- Radius
+- Shadow
+- Animation durations
+- Transition curves
+
+Do not hardcode inconsistent colours across individual components.
+
+---
+
+30. THE SIGNATURE VISUAL FEATURE — INTELLIGENCE FLOW
+
+Build a unique AgentX visual component called:
+
+INTELLIGENCE FLOW
+
+This is the brand's signature visualization.
+
+It should represent the process:
+
+USER STREAM
+
+→
+
+INTENT INTERPRETER
+
+→
+
+CANDIDATE SPACE
+
+→
+
+SEARCH INTELLIGENCE
+
+→
+
+DECISION GATE
+
+The flow should be visually connected.
+
+Nodes may illuminate as the system processes a request.
+
+The active node should have a restrained cyan highlight.
+
+Completed stages should be subdued.
+
+Future stages should be neutral.
+
+Use this component on:
+
+- Command Center
+- Live Simulator
+- Demo mode
+
+This must become the visual identity of AgentX.
+
+Do not make it a generic diagram.
+
+Make it elegant, interactive, and data-driven.
+
+---
+
+31. JUDGE MODE
+
+Create a special presentation mode.
+
+Name:
+
+JUDGE MODE
+
+This should be optimized for a competition presentation.
+
+When activated:
+
+- Hide unnecessary sidebar elements
+- Increase simulator readability
+- Expand decision visualization
+- Increase important text slightly
+- Focus on the live simulation
+- Reduce distractions
+- Show benchmark summary
+- Keep the UI visually clean
+
+Create a dedicated demo workflow:
+
+1. Start scenario
+2. Stream shopper request
+3. Watch constraints emerge
+4. Observe candidate reduction
+5. Watch search decisions
+6. Introduce correction
+7. Observe recovery
+8. Demonstrate safe commitment
+9. Show benchmark evidence
+
+Allow scenario replay.
+
+The demo must be repeatable.
+
+Do not depend on unpredictable AI responses for the core presentation.
+
+---
+
+32. FIRST IMPRESSION REQUIREMENTS
+
+Within the first 5 seconds, a judge must understand:
+
+WHAT AGENTX IS
+
+WHY IT IS DIFFERENT
+
+WHAT IT DOES
+
+HOW IT MAKES DECISIONS
+
+HOW ITS PERFORMANCE IS MEASURED
+
+The first screen should not require scrolling to understand the project.
+
+Within 30 seconds, the judge should be able to launch a live simulation.
+
+Within 60 seconds, the judge should be able to see the intelligence behind a decision.
+
+---
+
+33. FINAL DESIGN QUALITY CONTROL
+
+Before declaring the redesign complete, audit the entire project.
+
+Check:
+
+- Every page
+- Every button
+- Every navigation link
+- Every animation
+- Every chart
+- Every responsive layout
+- Every loading state
+- Every empty state
+- Every error state
+- Every modal
+- Every tooltip
+- Every form
+- Every configuration control
+
+Remove:
+
+- Dead controls
+- Fake data
+- Placeholder text
+- Broken links
+- Duplicate panels
+- Excessive gradients
+- Unnecessary animations
+- Inconsistent padding
+- Unaligned typography
+- Overcrowded layouts
+- Misleading metrics
+
+Test the application.
+
+Fix errors.
+
+Do not stop after generating the first version.
+
+---
+
+34. THE FINAL RESULT
+
+The final AgentX application should feel like a product developed by a world-class AI engineering and product design team.
+
+It should be:
+
+- Futuristic
+- Premium
+- Intelligent
+- Visually distinctive
+- Data-driven
+- Scientifically credible
+- Extremely responsive
+- Beautifully animated
+- Easy to understand
+- Competition-ready
+- Judge-friendly
+- Technically honest
+
+The design must create a powerful first impression without compromising functionality.
+
+Do not just make AgentX look futuristic. Make its intelligence visible.
+
+The most important page is the Live Anticipation Simulator.
+
+The most important visual concept is the live transformation of shopper intent into a safe decision.
+
+The most important design principle is:
+
+SHOW THE INTELLIGENCE. DON'T DECORATE THE DASHBOARD.
+
+Begin by auditing the existing project and creating a plan. Then implement the redesign page by page, preserving existing functionality and connecting every visual element to real application data wherever available.
+
+Do not merely provide a design proposal. Implement the changes in the existing codebase, test them, fix visual and functional problems, and deliver a complete polished experience.

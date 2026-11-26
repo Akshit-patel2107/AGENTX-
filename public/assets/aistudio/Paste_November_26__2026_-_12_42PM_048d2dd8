@@ -1,0 +1,1629 @@
+# MASTER ENGINEERING PROMPT — AGENTX
+## TRANSFORM THE EXISTING DEMO INTO A FULLY FUNCTIONAL COMPETITION SUBMISSION
+
+Act as a senior AI engineer, autonomous-agent researcher, Python engineer, full-stack developer, algorithm designer, testing engineer, security reviewer, and competition technical architect.
+
+Your task is to upgrade my **existing AgentX demo project** into a genuinely working, end-to-end AI agent suitable for submission to the **AgentX Challenge at Techfest IIT Bombay, by Rezolve.ai**.
+
+I already have the demo website and UI. Your job is NOT to build another mock website.
+
+Your job is to transform the existing demo into a real, functioning AI system with actual logic, real product data, real decisions, real testing, real evaluation, and working interactions.
+
+---
+
+# 0. ABSOLUTE MISSION
+
+Currently, my project has a demo/frontend experience.
+
+I need the actual working intelligence behind it.
+
+Upgrade it so that it can:
+
+- Receive shopping requests one word at a time.
+- Understand evolving user intent in real time.
+- Extract product constraints.
+- Maintain an evolving intent state.
+- Filter a real product catalogue.
+- Maintain and update candidate products.
+- Handle changing user preferences and corrections.
+- Make real WAIT, SEARCH, and COMMIT decisions.
+- Search efficiently.
+- Prevent incorrect product commitments.
+- Evaluate itself on the provided development dataset.
+- Calculate real performance metrics.
+- Compare results against the official baseline.
+- Provide real outputs for competition submission.
+- Run reliably during the demo and judging.
+
+The final system must be a real working AI agent, not a visual simulation.
+
+## Core objective
+
+**DEMO UI → FUNCTIONAL AGENT → TESTED MODEL → BENCHMARKED SYSTEM → SUBMISSION-READY PROJECT**
+
+Do not stop after improving the frontend.
+
+Do not simply explain what should be done.
+
+Inspect, implement, integrate, test, and fix the project to the maximum extent possible within the available environment.
+
+---
+
+# 1. NON-NEGOTIABLE PROJECT PROTECTION
+
+Before changing anything, inspect the entire existing project.
+
+Examine:
+
+- Source files
+- Directory structure
+- Frontend framework
+- Backend implementation
+- API connections
+- State management
+- Existing components
+- Existing simulator
+- Existing decision logic
+- Existing product data
+- Catalogue handling
+- Search implementation
+- Evaluation tools
+- Configuration files
+- Dependencies
+- Runtime and build setup
+- Connected services
+- Existing errors and incomplete functions
+
+Determine what already works and what is only simulated.
+
+Do not:
+
+- Delete my existing project.
+- Rebuild it from scratch.
+- Replace working backend logic with mock logic.
+- Replace my actual catalogue with fictional products.
+- Generate fake benchmark scores.
+- Hardcode answers to evaluation cases.
+- Create fake activity logs.
+- Invent successful tests.
+- Invent AI confidence values.
+- Invent product matches.
+- Make the application appear operational when it is not.
+- Remove existing features to simplify implementation.
+- Break existing connections or APIs.
+- Replace real evaluator outputs with UI-generated values.
+- Create a visually convincing but non-functional prototype.
+- Change the algorithm just to make the demo look impressive.
+- Add unrelated features that increase project risk.
+
+Preserve existing architecture wherever possible.
+
+Make a recoverable checkpoint before major changes if the environment supports it.
+
+If something is already working, improve it only when technically justified.
+
+If a required capability is missing, implement it properly rather than simulating it.
+
+---
+
+# 2. PHASE ONE — COMPLETE PROJECT AUDIT
+
+Before implementation, conduct a full audit of the existing project.
+
+Identify:
+
+- What is working
+- What is partially working
+- What is broken
+- What is missing
+- What is mocked
+- What is real
+- What is not connected
+- What is fragile
+- What could fail during the demo
+- What could fail during evaluation
+
+Create an internal engineering map of the project and prioritize problems.
+
+### P0 — Critical
+
+Anything preventing the project from running, evaluation from executing, or AgentX from correctly processing requests.
+
+### P1 — High
+
+Incorrect parsing, wrong decisions, broken corrections, evaluator incompatibility, severe performance issues, or inability to reproduce results.
+
+### P2 — Medium
+
+Robustness gaps, poor logging, missing tests, weak observability, confusing explanations.
+
+### P3 — Polish
+
+UI improvements, animations, typography, spacing, minor visual refinements.
+
+Technical correctness must always outrank cosmetic polish.
+
+Do not immediately modify code before understanding the architecture.
+
+---
+
+# 3. UNDERSTAND THE ACTUAL COMPETITION TASK
+
+AgentX is an anticipatory commerce AI agent.
+
+A shopper does not provide a complete request at once.
+
+Instead, the request arrives sequentially, word by word.
+
+Example:
+
+"black"
+
+"running"
+
+"shoes"
+
+"size nine"
+
+"under two thousand"
+
+The agent must understand what the shopper wants before the complete request is provided.
+
+It must continuously decide whether to:
+
+- WAIT for more information.
+- SEARCH for appropriate candidates.
+- COMMIT to a product when it is safe.
+
+The agent must balance:
+
+- Early decisions
+- Correctness
+- User intent
+- Search efficiency
+- Candidate ambiguity
+- Corrections
+- Incomplete requests
+- Wrong commitment risk
+
+A wrong commitment is a serious failure.
+
+The agent must not commit merely because a product looks plausible.
+
+---
+
+# 4. BUILD THE ACTUAL AGENT ENGINE
+
+Create a real modular implementation.
+
+Adapt the following structure to the existing project instead of forcing an unnecessary rewrite.
+
+```text
+agentx/
+├── parser.py
+├── intent_state.py
+├── candidate_tracker.py
+├── correction_handler.py
+├── search_policy.py
+├── decision_engine.py
+├── safety_guard.py
+├── calibration.py
+├── evaluation.py
+├── metrics.py
+├── robustness.py
+└── agent.py
+```
+
+Each module must have a clearly defined responsibility.
+
+Avoid placing the entire agent inside one giant file.
+
+## 4.1 Incremental parser
+
+Implement a real incremental parser.
+
+It should detect and extract shopping information from partial input.
+
+Supported intent slots, where relevant:
+
+- Product category
+- Product type
+- Brand
+- Color
+- Size
+- Price limit
+- Minimum or maximum price
+- Gender/category targeting if relevant
+- Product attributes
+- Negative constraints
+- Exclusions
+
+Examples:
+
+- Black running shoes
+- White Nike shoes
+- Shoes below 2000
+- Size 9
+- Not red
+- No Nike
+- Under ₹2k
+- Less than two thousand
+- Budget around 1500
+- Between 1000 and 3000
+
+The parser must be incremental.
+
+When a new token arrives, update the current intent instead of restarting the interaction unnecessarily.
+
+### Parser requirements
+
+- Handle common spelling variations.
+- Handle numerical prices.
+- Handle product synonyms.
+- Handle punctuation.
+- Handle case differences.
+- Handle whitespace variations.
+- Avoid interpreting unrelated words as constraints.
+- Preserve unknown tokens instead of silently discarding them.
+- Track ambiguous interpretations.
+- Distinguish confirmed constraints from uncertain interpretations.
+
+If fuzzy matching is implemented, use a controlled threshold and evaluate its impact.
+
+Do not let fuzzy matching introduce dangerous incorrect filters.
+
+---
+
+# 5. HINGLISH AND LANGUAGE VARIATIONS
+
+Implement a practical normalization layer for common Hindi-English shopping terms and transliterations.
+
+Examples:
+
+- kaala → black
+- kala → black
+- safed → white
+- laal → red
+- neela → blue
+- joota → shoes
+- joote → shoes
+- sasta → inexpensive/low-price intent
+- mahanga → expensive/high-price intent
+- hazaar → thousand
+- do hazaar → 2000
+
+Include common mixed-language expressions where practical.
+
+Examples:
+
+- "black shoes chahiye"
+- "white running shoes"
+- "do hazaar ke under"
+- "size 9 chahiye"
+- "nahi, white"
+- "black nahi white"
+
+Normalization must not force uncertain translations into confirmed constraints.
+
+When uncertain, mark the interpretation as ambiguous or preserve it for later.
+
+Do not claim broad Hindi understanding if only a limited vocabulary is supported.
+
+---
+
+# 6. INTENT STATE MANAGEMENT
+
+Implement a persistent evolving intent state for each request.
+
+The state should include:
+
+- Original request tokens
+- Normalized tokens
+- Confirmed constraints
+- Tentative constraints
+- Excluded constraints
+- Constraint history
+- Current correction status
+- Parser ambiguity
+- Request completion state
+- Previous state snapshot
+- State version
+- Timestamp where applicable
+
+Each new word should update the state.
+
+The system must distinguish:
+
+- New information
+- Repeated information
+- Contradictory information
+- Corrected information
+- Excluded information
+- Uncertain information
+
+Do not lose confirmed constraints unless the user corrects or removes them.
+
+---
+
+# 7. CANDIDATE TRACKER — REAL PRODUCT FILTERING
+
+Use the actual competition product catalogue.
+
+Do not create fake products to make the interface appear functional.
+
+Implement a candidate tracker that:
+
+1. Loads the catalogue.
+2. Validates catalogue fields.
+3. Stores the full product collection.
+4. Maintains the active candidate set.
+5. Applies confirmed constraints.
+6. Updates candidates as intent changes.
+7. Supports exclusions.
+8. Supports constraint removal or correction.
+9. Handles empty candidate sets safely.
+10. Tracks candidate counts across each step.
+
+Filtering must be explainable.
+
+For each filtering operation, record:
+
+- Constraint applied
+- Candidate count before
+- Candidate count after
+- Products removed
+- Products remaining
+- Reason for filtering
+
+Use efficient filtering.
+
+Avoid unnecessary catalogue rescanning if a more efficient structure is justified.
+
+Do not over-engineer optimization for a small catalogue.
+
+---
+
+# 8. CORRECTION HANDLING — CRITICAL FEATURE
+
+The system must understand when a shopper changes their mind.
+
+Examples:
+
+- Black, actually white.
+- Size 9, no wait, size 10.
+- Under 2000, make it 2500.
+- Adidas — sorry, Nike.
+- Black instead of white.
+- White and black.
+- Not black.
+- Maybe blue.
+- White shoes, but not running shoes.
+
+Implement correction detection and correction handling.
+
+Recognize cues such as:
+
+- Actually
+- No
+- Wait
+- Instead
+- I mean
+- Sorry
+- Change it to
+- Make it
+- Rather
+- Not that
+- Replace
+- Hindi/Hinglish equivalents where supported
+
+Correction detection must be context-sensitive.
+
+### Replacement
+
+"Black, actually white."
+
+Replace black with white.
+
+### Addition
+
+"Black and white."
+
+Keep both colors if the catalogue and intent support this interpretation.
+
+### Exclusion
+
+"Not black."
+
+Exclude black.
+
+### Correction
+
+"Size 9, no wait, size 10."
+
+Replace size 9 with size 10.
+
+### Numerical correction
+
+"Under 2000... actually 2500."
+
+Update the budget.
+
+### Brand correction
+
+"Nike, no Adidas."
+
+Update the brand.
+
+After a correction:
+
+- Update intent state.
+- Recalculate candidate products.
+- Invalidate stale decisions.
+- Prevent unsafe immediate commitment.
+- Record correction history.
+- Ensure the old constraint is no longer active.
+- Re-evaluate whether a search is necessary.
+
+Do not simply append the new constraint to the old one.
+
+A correction must change actual system behavior.
+
+---
+
+# 9. SEARCH POLICY — REDUCE WASTED SEARCHES
+
+Implement a real search policy.
+
+Do not trigger unnecessary searches after every word.
+
+Search only when justified by the actual state and competition objectives.
+
+Implement where appropriate:
+
+- Search caching
+- Duplicate query detection
+- Candidate-set change detection
+- Search cooldown or stabilization
+- Search budget
+- Search reason logging
+- Search skipping
+- Search result validation
+- Reuse of previous results
+
+Search decisions must be based on actual logic.
+
+If the provided catalogue is local and filtering is sufficient, do not pretend an external web search occurred.
+
+Clearly distinguish:
+
+- Local catalogue filtering
+- External search
+- Cached search
+- Search skipped
+
+If external search is not needed or configured, AgentX must still work on the provided catalogue.
+
+Do not require paid APIs for core functionality.
+
+---
+
+# 10. DECISION ENGINE — WAIT, SEARCH, COMMIT
+
+Implement the actual decision engine.
+
+At each step, decide between:
+
+**WAIT**
+
+**SEARCH**
+
+**COMMIT**
+
+These decisions must be generated by real backend logic.
+
+## WAIT
+
+Choose WAIT when:
+
+- Intent is incomplete.
+- The current product set is ambiguous.
+- The parser is uncertain.
+- A correction has just occurred.
+- More information may materially improve the result.
+- Safety requirements are not satisfied.
+- Premature commitment could be incorrect.
+
+## SEARCH
+
+Choose SEARCH when:
+
+- Search is likely to improve candidate quality.
+- Current candidates are insufficient.
+- Search can resolve relevant uncertainty.
+- Search policy permits it.
+- Search budget is available.
+- Search is not a redundant duplicate.
+
+## COMMIT
+
+Commit only when justified under the actual system's rules.
+
+Investigate:
+
+- Candidate uniqueness
+- Parser certainty
+- Intent stability
+- Constraint completeness
+- Correction risk
+- Catalogue consistency
+- Product eligibility
+- Budget compliance
+- Search result freshness
+
+Do not commit solely because one candidate remains.
+
+A single remaining product does not prove the shopper's intent was correctly understood.
+
+Do not commit because of an arbitrary confidence score.
+
+Build a transparent decision policy with clearly defined conditions.
+
+The system must explain:
+
+- Why it waited.
+- Why it searched.
+- Why it committed.
+- Why it refused to commit.
+
+---
+
+# 11. SAFE COMMIT GUARD
+
+Implement a dedicated safety layer between the decision engine and COMMIT.
+
+Before allowing commitment, check:
+
+- Product exists.
+- Product is in the current candidate set.
+- Product satisfies all confirmed constraints.
+- Product satisfies price restrictions.
+- Product satisfies brand restrictions.
+- Product satisfies exclusions.
+- Candidate state is not stale.
+- No unresolved correction is pending.
+- Parser ambiguity is within allowed policy.
+- Candidate selection is valid.
+- No contradictory confirmed constraints exist.
+
+If any check fails:
+
+- Block COMMIT.
+- Return WAIT or another valid action based on policy.
+- Record the blocked commitment reason.
+- Display the safety outcome in the UI.
+
+Wrong commits are a priority failure.
+
+Never bypass the guard to improve the demo.
+
+---
+
+# 12. CANDIDATE SELECTION AND RANKING
+
+Implement a ranking system only if useful and compatible with the challenge.
+
+Candidate selection should consider confirmed constraints first.
+
+Optional ranking factors:
+
+- Exact category match
+- Brand match
+- Color match
+- Size match
+- Budget compliance
+- Attribute match
+- Catalogue quality
+- Availability if provided
+
+Hard constraints must never be overridden by ranking.
+
+For example, a product above the shopper's confirmed maximum budget must not be selected merely because its ranking score is higher.
+
+Clearly distinguish:
+
+**Filtering = eligibility**
+
+**Ranking = preference among eligible products**
+
+Do not combine these carelessly.
+
+---
+
+# 13. EVALUATION — ACTUAL COMPETITION METRICS
+
+Inspect the provided official evaluation files before implementing evaluation.
+
+Find and use the actual evaluator and scoring definitions.
+
+Do not invent the scoring formula.
+
+Do not replace the official scoring system with a custom formula and call it official.
+
+Run AgentX on the actual public development dataset.
+
+If the dataset or official evaluator is missing:
+
+- Identify what is missing.
+- Do not fabricate results.
+- Implement the compatible evaluation pipeline where possible.
+- Clearly report what cannot be verified.
+
+Calculate all metrics supported by the official evaluator.
+
+Potential metrics include:
+
+- Accuracy
+- Earliness
+- Wrong commitments
+- Search efficiency
+- Wasted searches
+- Decision distribution
+- Requests evaluated
+- Runtime
+- Baseline comparison
+
+Only include metrics that are supported or clearly label custom diagnostics separately.
+
+## Baseline comparison
+
+Run:
+
+1. Official baseline.
+2. AgentX.
+3. AgentX configurations, if useful.
+
+Use identical dataset conditions.
+
+Produce a comparison.
+
+The goal is to improve on the baseline without sacrificing accuracy.
+
+Do not optimize earliness at the expense of incorrect commits.
+
+---
+
+# 14. CALIBRATION AND THRESHOLD OPTIMIZATION
+
+Implement a configuration and calibration system.
+
+If thresholds are used, make them configurable.
+
+Evaluate possible settings against the public development dataset.
+
+Examples:
+
+- Parser confidence threshold
+- Fuzzy matching threshold
+- Commit threshold
+- Search budget
+- Correction stabilization
+- Ambiguity threshold
+
+Avoid overfitting.
+
+Use:
+
+- Controlled parameter sweeps
+- Reproducible evaluation
+- Sensitivity analysis
+- Comparison tables
+- Clear configuration versions
+
+Do not tune on hidden test data.
+
+Do not hardcode development-set answers.
+
+If a calibration parameter is not supported by the architecture, do not add a meaningless setting.
+
+---
+
+# 15. ROBUSTNESS TESTING
+
+Build a real robustness test suite.
+
+Test the following categories.
+
+### A. Late constraints
+
+"shoes → black → size 9 → budget"
+
+Ensure earlier decisions are reconsidered.
+
+### B. Corrections
+
+"black → actually white"
+
+Ensure state updates correctly.
+
+### C. Contradictions
+
+"black → white"
+
+Determine whether the second term is a correction, addition, or unresolved ambiguity.
+
+### D. Typos
+
+"runing shose"
+
+Test typo handling without aggressive incorrect matching.
+
+### E. Ambiguity
+
+"Apple"
+
+Determine whether it could mean a brand or product.
+
+### F. Budget variations
+
+- under 2k
+- less than 2000
+- ₹2000 max
+
+### G. Negative constraints
+
+- not black
+- no Nike
+
+### H. Hinglish
+
+- black shoes chahiye
+
+### I. Repeated constraints
+
+"black → black → black"
+
+Ensure duplicate constraints do not cause unnecessary state changes or searches.
+
+### J. Unexpected word order
+
+"under 2000 → black → size 9 → shoes"
+
+Ensure the system works when shopper information is not in conventional order.
+
+### K. Empty candidates
+
+Ensure no unsafe commitment occurs.
+
+### L. Correction after search
+
+Ensure search results and cached candidates do not retain stale intent.
+
+### M. Correction after potential commitment
+
+Ensure a previously selected product is not treated as permanently valid after the shopper changes constraints.
+
+Create tests for these cases.
+
+Run the tests.
+
+Fix failures.
+
+---
+
+# 16. AUTOMATED TESTS
+
+Create real automated tests.
+
+Test each component separately.
+
+## Parser tests
+
+Test:
+
+- Category
+- Color
+- Brand
+- Size
+- Budget
+- Negation
+- Synonyms
+- Typos
+- Hinglish
+- Ambiguous tokens
+
+## State tests
+
+Test:
+
+- New constraints
+- Repeated constraints
+- Constraint replacement
+- Constraint removal
+- Exclusions
+- State history
+- State consistency
+
+## Candidate tracker tests
+
+Test:
+
+- Filtering
+- Candidate count
+- Empty result
+- Multiple constraints
+- Corrected constraints
+- Budget boundaries
+- Product validation
+
+## Decision engine tests
+
+Test:
+
+- WAIT
+- SEARCH
+- COMMIT
+- Unsafe commitment
+- Ambiguous candidate set
+- Incomplete intent
+- Search budget
+- Corrections
+
+## Safety tests
+
+Test:
+
+- Product outside budget
+- Product with wrong size
+- Wrong color
+- Wrong brand
+- Excluded product
+- Stale candidate
+- Pending correction
+- Invalid product ID
+
+Tests must run automatically and return actual pass/fail results.
+
+Do not merely generate test files without executing them.
+
+---
+
+# 17. MAKE THE EXISTING WEBSITE FUNCTIONAL
+
+This section is extremely important.
+
+Keep my current UI, layout, colors, typography, sidebar, dashboard, animations, and design identity wherever possible.
+
+Upgrade the frontend from a demo to a real connected application.
+
+## Every relevant control must work
+
+Audit every visible button, control, menu, tab, filter, slider, dropdown, input, and action.
+
+For every control, determine:
+
+- What it is supposed to do.
+- Whether it already works.
+- Whether it is connected to real state.
+- Whether it needs backend integration.
+- Whether it currently displays fake data.
+
+Fix broken controls.
+
+Remove inert buttons or clearly label unavailable functionality.
+
+Do not leave buttons that look functional but do nothing.
+
+## Live Simulator
+
+The simulator must use the actual AgentX engine.
+
+When the user enters words:
+
+- Send tokens to the real parser.
+- Update intent state.
+- Update candidate set.
+- Trigger actual search policy.
+- Generate actual WAIT/SEARCH/COMMIT decisions.
+- Display real decision reasons.
+- Update candidate counts.
+- Show corrections.
+- Display the actual selected product.
+
+No simulated hardcoded decision sequence.
+
+No pre-programmed fake animation pretending to be the model.
+
+Animations should represent actual backend state changes.
+
+## Command Center
+
+Connect dashboard metrics to actual evaluation or runtime data.
+
+Use real:
+
+- Accuracy
+- Commit statistics
+- Wrong commits
+- Search statistics
+- Evaluation runs
+- Recent activity
+
+If no data exists yet, show a useful empty state.
+
+## Benchmark Arena
+
+Connect it to actual evaluation runs.
+
+Allow the user to run evaluations where supported.
+
+Display real results.
+
+Allow comparison with baseline.
+
+## Robustness Lab
+
+Connect it to the actual robustness test suite.
+
+Display real pass/fail results.
+
+Allow test execution if supported.
+
+## Search Intelligence
+
+Connect it to actual search logs and policies.
+
+Show real search and skipped-search behavior.
+
+## Agent Configuration
+
+Connect controls to real configuration parameters.
+
+Ensure saving and loading configuration actually works.
+
+---
+
+# 18. BACKEND AND FRONTEND CONNECTION
+
+Create a reliable connection between the existing UI and the real AgentX engine.
+
+Inspect the existing technology stack first.
+
+Use the most compatible architecture.
+
+If a backend is already present, integrate into it.
+
+If the project is frontend-only, implement the smallest appropriate backend or runtime layer.
+
+Preferred separation:
+
+### Frontend
+
+- Existing UI
+- Simulator
+- Dashboard
+- Charts
+- Controls
+- API client
+- State management
+
+### Backend
+
+- Agent engine
+- Parser
+- Intent state
+- Candidate filtering
+- Search policy
+- Decision engine
+- Safety guard
+- Evaluator
+- Metrics
+- Tests
+
+Python is preferred for competition logic, evaluation, and testing if the starter kit expects Python.
+
+If AI Studio cannot host or execute Python in the current environment:
+
+- Do not pretend Python is running.
+- Do not silently rewrite the official evaluator.
+- Build the appropriate standalone Python package.
+- Keep the frontend usable with the compatible implementation available.
+- Provide clear instructions for running the official model and evaluator locally.
+- Use a proper integration boundary between frontend and backend.
+
+The core algorithm must not depend on an expensive LLM API call for every incoming word.
+
+The agent must be able to operate deterministically on the provided catalogue.
+
+Use an LLM only if truly useful, optional, and properly controlled.
+
+The core challenge is algorithmic anticipation and safe decision-making—not simply calling Gemini repeatedly.
+
+---
+
+# 19. API REQUIREMENTS
+
+If a backend API is needed, implement clean endpoints or equivalent functions.
+
+Possible architecture:
+
+### Start request
+
+Create a new shopping session.
+
+### Process token
+
+Accept a new token and update the session.
+
+### Get session state
+
+Return current intent, candidates, action, and decision reasons.
+
+### Reset session
+
+Clear session state.
+
+### Run evaluation
+
+Run official evaluation where supported.
+
+### Run robustness tests
+
+Execute actual tests.
+
+### Get metrics
+
+Retrieve actual performance results.
+
+### Get configuration
+
+Return current agent settings.
+
+### Update configuration
+
+Validate and update supported settings.
+
+Use appropriate schemas.
+
+Handle errors.
+
+Prevent invalid input.
+
+Avoid excessive API calls.
+
+Maintain consistency between frontend state and backend state.
+
+---
+
+# 20. SESSION MANAGEMENT
+
+Each shopping request must have its own session state.
+
+Ensure:
+
+- Sessions are independent.
+- Reset works correctly.
+- Previous sessions do not leak constraints.
+- Product candidates are tied to the correct request.
+- Corrections affect only the current session.
+- Stale requests cannot overwrite newer state.
+- Session state can be reproduced for testing where possible.
+
+If persistent storage is unnecessary, do not add a complex database.
+
+Use the simplest reliable architecture.
+
+---
+
+# 21. ERROR HANDLING
+
+Implement robust error handling.
+
+Handle:
+
+- Catalogue loading failure
+- Invalid catalogue format
+- Missing fields
+- Invalid token
+- Parser failure
+- Search failure
+- Backend unavailable
+- Evaluation failure
+- Invalid configuration
+- Empty candidate set
+- Timeout
+- API failure
+
+Errors must never silently trigger unsafe commitment.
+
+The UI should show understandable messages.
+
+The backend should log technical details for debugging.
+
+Avoid exposing secrets or API keys.
+
+---
+
+# 22. REPRODUCIBILITY
+
+The system must be reproducible.
+
+Ensure:
+
+- Deterministic decisions when the same input and configuration are used, unless randomness is explicitly necessary.
+- Fixed random seeds where applicable.
+- Versioned configuration.
+- Evaluation output saved to files.
+- Evaluation runs identifiable.
+- Test outputs reproducible.
+- Metrics calculated from recorded outcomes.
+
+The competition submission must not depend on a specific demonstration session.
+
+Judges should be able to run the actual system themselves.
+
+---
+
+# 23. PERFORMANCE AND EFFICIENCY
+
+The system should be lightweight.
+
+Avoid:
+
+- Excessive LLM requests
+- Repeated catalogue loading
+- Repeated identical searches
+- Unnecessary full-page renders
+- Excessive dependencies
+- Unnecessary background processes
+- Uncontrolled API costs
+
+Measure actual latency where possible.
+
+Use caching appropriately.
+
+Do not claim performance improvements without measurement.
+
+---
+
+# 24. VISUAL DATA MUST BE REAL
+
+My website already has a dashboard and visual design.
+
+Preserve the design, but connect the information to the real system.
+
+Do not fabricate:
+
+- KPI values
+- Accuracy percentages
+- Search counts
+- Candidate counts
+- AI confidence
+- Benchmark charts
+- System status
+- Successful test rates
+- Product selections
+- Historical trends
+
+If data is unavailable, display:
+
+- Not yet evaluated
+- No data available
+- Not tested
+- Backend unavailable
+
+Never use fake values merely to make the dashboard look populated.
+
+The judge must be able to trust the interface.
+
+---
+
+# 25. COMPETITION DEMO MODE
+
+If a demo mode already exists, upgrade it to use the actual agent.
+
+If it doesn't, create a reliable demonstration workflow that doesn't compromise the real engine.
+
+It should allow the user to demonstrate controlled scenarios:
+
+### Scenario 1 — Early understanding
+
+"black → running → shoes → size 9 → under 2000"
+
+### Scenario 2 — Correction
+
+"black → actually white"
+
+### Scenario 3 — Late budget
+
+"shoes → running → black → under 2000"
+
+### Scenario 4 — Ambiguity
+
+An ambiguous request that should trigger WAIT.
+
+### Scenario 5 — Safe commit
+
+A scenario where the actual decision engine is allowed to COMMIT.
+
+The demo must use the real algorithm.
+
+Scenarios may be predefined inputs, but outputs must not be predefined.
+
+The model should calculate each result live.
+
+Include a reset control.
+
+Allow repeatable execution.
+
+Do not artificially force a successful commitment.
+
+If the correct decision is WAIT, demonstrate WAIT honestly.
+
+---
+
+# 26. SUBMISSION OUTPUT GENERATION
+
+Prepare the project to generate real files required for submission.
+
+## A. Evaluation output
+
+Produce structured evaluation output containing:
+
+- Agent configuration
+- Dataset identifier
+- Number of requests
+- AgentX metrics
+- Baseline metrics
+- Metric comparison
+- Runtime
+- Evaluation timestamp
+- Errors or warnings
+
+Use machine-readable formats such as JSON and CSV where appropriate.
+
+## B. Benchmark report
+
+Generate a clear summary of actual evaluation results.
+
+Include:
+
+- AgentX performance
+- Baseline performance
+- Improvements or regressions
+- Accuracy
+- Earliness
+- Wrong commits
+- Search efficiency
+- Limitations
+- Reproducibility details
+
+## C. Robustness report
+
+Generate a report containing:
+
+- Test categories
+- Test counts
+- Passed tests
+- Failed tests
+- Failure examples
+- Root causes
+- Known limitations
+
+## D. Architecture documentation
+
+Create concise technical documentation describing:
+
+- System architecture
+- Parsing approach
+- Intent state
+- Candidate tracking
+- Correction handling
+- Search policy
+- Decision policy
+- Commit safety
+- Evaluation methodology
+
+Do not claim components are implemented if they aren't.
+
+---
+
+# 27. CREATE A PROPER REPOSITORY STRUCTURE
+
+Inspect my existing structure and improve it if necessary.
+
+A submission-ready project should be easy for judges to understand.
+
+Organize code logically.
+
+Include appropriate files such as:
+
+- README.md
+- requirements.txt or package manifest
+- .env.example
+- Agent source
+- Evaluation runner
+- Test suite
+- Catalogue handling
+- Configuration
+- Output directory
+- Documentation
+- Demo instructions
+
+Do not commit secrets.
+
+Do not remove starter kit files that the evaluator requires.
+
+Do not rename required evaluator files without a clear reason.
+
+Do not create duplicate versions of the same implementation.
+
+---
+
+# 28. README — JUDGE-FRIENDLY DOCUMENTATION
+
+Create a complete professional README.
+
+It should contain:
+
+## Project title
+
+AgentX — Anticipatory Commerce Intelligence
+
+## Overview
+
+What AgentX is.
+
+## Problem
+
+Why traditional shopping search waits for the completed query and why incremental understanding is useful.
+
+## Solution
+
+How AgentX anticipates intent as the request evolves.
+
+## Core features
+
+- Incremental parsing
+- Intent tracking
+- Candidate filtering
+- Correction handling
+- Search policy
+- WAIT / SEARCH / COMMIT decisions
+- Safety guard
+- Benchmark evaluation
+- Robustness tests
+
+Only list genuinely implemented features.
+
+## Architecture
+
+Explain the actual architecture.
+
+## Installation
+
+Provide exact commands that work.
+
+## Running the application
+
+Provide exact commands.
+
+## Running tests
+
+Provide exact commands.
+
+## Running evaluation
+
+Provide exact commands.
+
+## Running the demo
+
+Provide exact steps.
+
+## Configuration
+
+Explain real settings.
+
+## Results
+
+Include only actual benchmark results.
+
+## Limitations
+
+Be honest.
+
+## Future improvements
+
+Separate future ideas from completed features.
+
+The README must be clear enough that an unfamiliar technical judge can run the project.
+
+---
+
+# 29. FINAL AUDIT — DO NOT STOP EARLY
+
+After implementing the system, perform a full audit.
+
+## Functional audit
+
+- Does the application start?
+- Does the backend start?
+- Does the frontend connect?
+- Does token input work?
+- Does intent extraction work?
+- Does candidate filtering work?
+- Does correction handling work?
+- Does search policy work?
+- Does decision logic work?
+- Does the safety guard work?
+- Does reset work?
+- Does the demo work?
+- Do evaluation tools work?
+- Are the results genuine?
+
+## Code audit
+
+- Are there placeholder functions?
+- Are there fake decision responses?
+- Are there hardcoded outputs?
+- Are there unused buttons?
+- Are there duplicate implementations?
+- Are there broken imports?
+- Are there missing dependencies?
+- Are there silent errors?
+- Are there unnecessary API calls?
+
+## Safety audit
+
+- Can an incorrect product be committed?
+- Can stale candidates be selected?
+- Can a correction be ignored?
+- Can budget constraints be violated?
+- Can excluded products be selected?
+- Can parser ambiguity lead to unsafe COMMIT?
+
+## Submission audit
+
+- Is the project reproducible?
+- Can the evaluator run it?
+- Are installation steps correct?
+- Are test commands correct?
+- Is the dataset correctly loaded?
+- Are evaluation metrics genuine?
+- Are output files created?
+- Are limitations documented?
+
+Fix the issues you can actually fix.
+
+Re-run affected tests after every important fix.
+
+---
+
+# 30. PRIORITY ORDER
+
+Work in the following order.
+
+### Priority 1 — Core working model
+
+Build the actual parser, intent state, candidate tracker, correction handler, search policy, decision engine, and safety guard.
+
+### Priority 2 — Dataset integration
+
+Load the actual competition catalogue and development dataset.
+
+Validate their formats.
+
+### Priority 3 — Evaluation
+
+Run the official evaluator and baseline.
+
+Calculate genuine metrics.
+
+Identify failures.
+
+### Priority 4 — Robustness
+
+Run edge cases and correction tests.
+
+Fix critical errors.
+
+### Priority 5 — Frontend integration
+
+Connect the existing website to the actual agent.
+
+Remove fake interactions and mock decisions.
+
+### Priority 6 — Demo reliability
+
+Ensure the live demo runs repeatedly without resetting the entire application or crashing.
+
+### Priority 7 — Submission materials
+
+Prepare outputs, README, architecture, benchmark results, limitations, and video-ready scenarios.
+
+### Priority 8 — Final verification
+
+Run the full test suite and evaluation one final time.
+
+---
+
+# 31. IMPORTANT DEVELOPMENT RULES
+
+1. Do not merely give me a plan. Implement the changes.
+2. Do not stop after UI redesign.
+3. Do not make the website appear functional without real logic.
+4. Do not use fake metrics.
+5. Do not fabricate evaluation results.
+6. Do not hardcode demo outcomes.
+7. Do not bypass safety checks.
+8. Do not overfit the public dataset.
+9. Do not require unnecessary paid AI services.
+10. Do not destroy my existing working project.
+11. Do not change the competition scoring system.
+12. Do not make unverified claims about performance.
+13. Do not hide errors.
+14. Do not silently skip tests.
+15. Do not claim success unless the feature has actually been verified.
+16. If you cannot execute a task in AI Studio, implement as much as possible and provide exact remaining commands and files required.
+17. Prefer working, simple, explainable engineering over complicated unnecessary architecture.
+18. Use the existing UI and make it reflect real agent state.
+19. Maintain compatibility with the official starter kit and evaluator.
+20. Keep the core intelligence independent from the frontend.
+
+---
+
+# 32. FINAL RESPONSE AFTER IMPLEMENTATION
+
+When finished, provide a clear report.
+
+### 1. What was already working
+
+List existing features inspected and verified.
+
+### 2. What you implemented
+
+List actual completed changes.
+
+### 3. What is now functional
+
+Describe the end-to-end working flow.
+
+### 4. Test results
+
+Provide tests actually executed and real pass/fail results.
+
+### 5. Benchmark results
+
+Provide real AgentX vs baseline numbers if successfully evaluated.
+
+### 6. Remaining issues
+
+List anything incomplete, broken, unverified, or blocked.
+
+### 7. Submission readiness
+
+Categorize each major component as:
+
+- VERIFIED
+- IMPLEMENTED, NOT YET VERIFIED
+- INCOMPLETE
+- BLOCKED
+
+### 8. Exact next steps
+
+Give me the exact actions I still need to perform manually, if any.
+
+Do not give me a falsely reassuring report.
+
+I need an honest, technically real, competition-ready implementation.
+
+---
+
+# FINAL OBJECTIVE
+
+Take my current AgentX demo project and turn it into a real, working, testable, benchmarkable anticipatory-commerce agent.
+
+The website is already built.
+
+**Upgrade the intelligence. Connect the UI to the real engine. Validate everything. Prepare the submission.**
+
+The finished project should be something I can confidently submit to IIT Bombay—not just something that looks impressive in screenshots.
