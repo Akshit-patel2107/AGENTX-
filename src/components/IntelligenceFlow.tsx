@@ -64,7 +64,7 @@ export const IntelligenceFlow: React.FC<IntelligenceFlowProps> = ({
         ? 'Correction detected'
         : step
           ? `${step.parseLatencyMs.toFixed(2)} ms parse`
-          : 'Incremental constraint extractor',
+          : 'Incremental slot extractor',
       accentOverride: step?.correctionDetected ? 'text-[#E8B45A]' : undefined
     },
     {
@@ -78,7 +78,7 @@ export const IntelligenceFlow: React.FC<IntelligenceFlowProps> = ({
         ? 'Rebuilt on override'
         : step
           ? `${step.eliminatedPct}% narrowed`
-          : 'Indexed commerce catalogue',
+          : 'Indexed product catalogue',
       accentOverride: step?.candidateSpaceRebuilt ? 'text-[#E8B45A]' : undefined
     },
     {
@@ -110,29 +110,29 @@ export const IntelligenceFlow: React.FC<IntelligenceFlowProps> = ({
 
   return (
     <div
-      className={`rounded-[14px] border border-[#202A38] bg-[#0B0F15]/80 ${compact ? 'p-3.5' : 'p-4'}`}
+      className={`rounded-[14px] border border-[#202A38]/80 bg-[#0B0F15]/70 ${compact ? 'p-3.5' : 'p-4'}`}
       aria-label="AgentX Intelligence Flow Pipeline"
     >
       <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
         <div className="flex items-center gap-2 min-w-0">
-          <span className="text-[12px] font-medium text-[#EDF3FC] whitespace-nowrap">
+          <span className="text-[13px] font-semibold text-[#EDF3FC] whitespace-nowrap">
             Anticipatory Pipeline
           </span>
           <span className="hidden sm:inline text-[#35465B]" aria-hidden="true">·</span>
-          <span className="hidden sm:inline text-[12px] text-[#6F8098] truncate">
+          <span className="hidden sm:inline text-[12.5px] text-[#8A9CB4] truncate">
             {step
-              ? `Active stage ${activeIdx + 1} of 5`
-              : 'Real-time 5-stage decision intelligence flow'}
+              ? `Stage ${activeIdx + 1} of 5 active`
+              : 'Real-time 5-stage decision flow'}
           </span>
         </div>
         {step && (
-          <span className="text-[11.5px] font-mono-tech text-[#9FB0C6] tabular-nums whitespace-nowrap">
+          <span className="text-[12px] font-mono-tech text-[#A9BAD0] tabular-nums whitespace-nowrap">
             Confidence {(step.confidence * 100).toFixed(1)}% · Risk {(step.riskScore * 100).toFixed(0)}%
           </span>
         )}
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-5 gap-2.5 items-stretch">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-2.5 items-stretch">
         {stages.map((st, idx) => {
           const isCurrent = step !== null && st.id === activeStage;
           const isCompleted = step !== null && idx < activeIdx;
@@ -151,27 +151,27 @@ export const IntelligenceFlow: React.FC<IntelligenceFlowProps> = ({
               <button
                 type="button"
                 onClick={() => onStageClick?.(st.id)}
-                className={`w-full text-left rounded-[12px] border transition-all duration-150 ${
+                className={`w-full text-left rounded-[12px] border transition-colors duration-150 ${
                   compact ? 'px-3.5 py-2.5' : 'px-4 py-3'
-                } ${surfaceClass} hover:border-[#35465B]`}
+                } ${surfaceClass} hover:border-[#3A4C63]`}
               >
                 <div className="flex items-center justify-between gap-2 mb-1">
-                  <span className="text-[11px] font-mono-tech text-[#6F8098]">{st.index}</span>
+                  <span className="text-[11.5px] font-mono-tech text-[#8496AE]">{st.index}</span>
                   <span
-                    className={`text-[10.5px] font-mono-tech ${
+                    className={`text-[11px] font-mono-tech ${
                       isCommitted
                         ? 'text-[#36C994]'
                         : isCurrent
                           ? 'text-[#49D5E6]'
                           : isCompleted
-                            ? 'text-[#9FB0C6]'
-                            : 'text-[#495668]'
+                            ? 'text-[#A9BAD0]'
+                            : 'text-[#6F829B]'
                     }`}
                   >
-                    {isCommitted ? 'Committed' : isCurrent ? 'Active' : isCompleted ? 'Done' : 'Idle'}
+                    {isCommitted ? 'Committed' : isCurrent ? 'Active' : isCompleted ? 'Done' : 'Ready'}
                   </span>
                 </div>
-                <div className="text-[12.5px] font-medium text-[#EDF3FC] truncate">{st.label}</div>
+                <div className="text-[13px] font-medium text-[#EDF3FC] truncate">{st.label}</div>
                 <div
                   className={`mt-1.5 text-[14px] font-mono-tech font-medium truncate tabular-nums ${
                     st.accentOverride ?? (isCurrent ? 'text-[#8BE7F1]' : 'text-[#EDF3FC]')
@@ -179,12 +179,12 @@ export const IntelligenceFlow: React.FC<IntelligenceFlowProps> = ({
                 >
                   {st.metric}
                 </div>
-                <div className="mt-0.5 text-[11px] text-[#6F8098] truncate">{st.subtext}</div>
+                <div className="mt-0.5 text-[11.5px] text-[#8A9CB4] truncate">{st.subtext}</div>
               </button>
 
               {idx < stages.length - 1 && (
                 <div
-                  className="hidden md:flex items-center justify-center -mx-1.5 z-10 pointer-events-none"
+                  className="hidden xl:flex items-center justify-center -mx-1.5 z-10 pointer-events-none"
                   aria-hidden="true"
                 >
                   <ChevronRight
@@ -192,8 +192,8 @@ export const IntelligenceFlow: React.FC<IntelligenceFlowProps> = ({
                       step && idx < activeIdx
                         ? 'text-[#49D5E6]'
                         : step && idx === activeIdx
-                          ? 'text-[#49D5E6]/70'
-                          : 'text-[#283445]'
+                          ? 'text-[#49D5E6]/75'
+                          : 'text-[#35465B]'
                     }`}
                   />
                 </div>

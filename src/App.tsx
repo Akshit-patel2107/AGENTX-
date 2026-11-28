@@ -469,6 +469,15 @@ export default function App() {
           onNavigate={setActivePage}
           isSimStreaming={isPlaying}
           backendConnected={Boolean(backendHealth?.connected)}
+          activeQuerySummary={
+            activeStep
+              ? {
+                  query: activeStep.receivedTokens.join(' '),
+                  decision: activeStep.decision,
+                  candidateCount: activeStep.candidateCount
+                }
+              : null
+          }
         />
 
         <main className="flex-1 px-4 py-6 lg:px-8 lg:py-7 max-w-[1640px] w-full mx-auto">

@@ -97,20 +97,20 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
   return (
     <div className="space-y-6 animate-panel-enter">
       {/* Page Header */}
-      <div className="rounded-[16px] border border-[#202A38] bg-[#111720] p-5 flex flex-wrap items-center justify-between gap-4">
+      <div className="rounded-[16px] border border-[#202A38] bg-[#111720] p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-[22px] font-semibold tracking-[-0.02em] text-[#EDF3FC]">
+          <h1 className="text-[24px] font-semibold tracking-[-0.02em] text-[#EDF3FC]">
             Decision Engine
           </h1>
-          <p className="text-[13px] text-[#9FB0C6] mt-1">
+          <p className="text-[13.5px] text-[#A9BAD0] mt-1 leading-relaxed">
             Inspect the connected 6-stage anticipatory pipeline, calibrated confidence curve, and
-            6-point commit safety guardrails.
+            live commit safety guardrails.
           </p>
         </div>
         <button
           type="button"
           onClick={() => onNavigate('agent-configuration')}
-          className="px-4 py-2 rounded-[10px] border border-[#283445] bg-[#151D28] hover:border-[#49D5E6]/60 text-xs font-medium text-[#EDF3FC] whitespace-nowrap transition-colors"
+          className="px-4 py-2.5 rounded-[10px] border border-[#283445] bg-[#151D28] hover:border-[#49D5E6]/60 text-xs font-medium text-[#EDF3FC] whitespace-nowrap transition-colors"
         >
           Tune Decision Policy
         </button>
@@ -144,26 +144,26 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                   ? 'text-[#49D5E6]'
                   : isWait
                     ? 'text-[#E8B45A]'
-                    : 'text-[#9FB0C6]';
+                    : 'text-[#A9BAD0]';
 
               return (
                 <div key={node.id}>
-                  <div className={`rounded-[12px] border px-3.5 py-2.5 transition-colors ${nodeStyle}`}>
+                  <div className={`rounded-[12px] border px-4 py-3 transition-colors ${nodeStyle}`}>
                     <div className="flex items-center justify-between gap-2">
-                      <span className={`text-[11.5px] font-mono-tech font-semibold uppercase tracking-wider ${labelTone}`}>
+                      <span className={`text-[12.5px] font-semibold ${labelTone}`}>
                         {node.stage}
                       </span>
-                      <span className="text-[10.5px] font-mono-tech text-[#6F8098]">
+                      <span className="text-[11px] font-mono-tech text-[#8496AE] tabular-nums">
                         0{idx + 1}
                       </span>
                     </div>
-                    <p className="mt-1 text-xs text-[#EDF3FC] leading-relaxed truncate" title={node.detail}>
+                    <p className="mt-1 text-[12.5px] text-[#EDF3FC] leading-relaxed" title={node.detail}>
                       {node.detail}
                     </p>
                   </div>
                   {idx < flowNodes.length - 1 && (
                     <div className="flex justify-center py-0.5" aria-hidden="true">
-                      <ArrowDown className="w-3.5 h-3.5 text-[#35465B]" />
+                      <ArrowDown className="w-3.5 h-3.5 text-[#3A4C63]" />
                     </div>
                   )}
                 </div>
@@ -200,7 +200,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                   id: 'COMMIT',
                   title: 'COMMIT',
                   sub: 'Authorize Action',
-                  desc: `Authorized only after all 6 safety guardrails pass, confidence ≥ ${Math.round(config.commitConfidenceThreshold * 100)}%, and stability ≥ ${config.minStabilityTokens} token(s).`,
+                  desc: `Authorized only after all safety guardrails pass, confidence ≥ ${Math.round(config.commitConfidenceThreshold * 100)}%, and stability ≥ ${config.minStabilityTokens} token(s).`,
                   tone: 'text-[#36C994]',
                   activeSurface: 'border-[#36C994]/60 ax-decision-commit'
                 }
@@ -209,7 +209,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                 return (
                   <div
                     key={st.id}
-                    className={`rounded-[12px] border p-4 transition-all duration-150 ${
+                    className={`rounded-[12px] border p-4 transition-colors duration-150 ${
                       isCurrent ? st.activeSurface : 'border-[#202A38] bg-[#0B0F15]'
                     }`}
                   >
@@ -218,11 +218,11 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                         {st.title}
                       </span>
                       {isCurrent && (
-                        <span className="text-[10.5px] font-mono-tech text-[#EDF3FC]">Active</span>
+                        <span className="text-[11px] font-mono-tech text-[#EDF3FC]">Active</span>
                       )}
                     </div>
-                    <div className="text-xs font-medium text-[#EDF3FC] mt-0.5">{st.sub}</div>
-                    <p className="mt-2 text-[12px] text-[#9FB0C6] leading-relaxed">{st.desc}</p>
+                    <div className="text-[12.5px] font-medium text-[#EDF3FC] mt-0.5">{st.sub}</div>
+                    <p className="mt-2 text-[12.5px] text-[#A9BAD0] leading-relaxed">{st.desc}</p>
                   </div>
                 );
               })}
@@ -235,7 +235,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
             subtitle={`Commit floor set at ${Math.round(config.commitConfidenceThreshold * 100)}%`}
           >
             {trajectoryData.length === 0 ? (
-              <div className="py-12 text-center text-xs text-[#6F8098]">
+              <div className="py-12 text-center text-xs text-[#8A9CB4]">
                 Load a scenario in the Live Simulator to chart confidence and risk across tokens.
               </div>
             ) : (
@@ -253,9 +253,9 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                       </linearGradient>
                     </defs>
                     <CartesianGrid stroke="#202A38" strokeDasharray="3 3" vertical={false} />
-                    <XAxis dataKey="short" stroke="#6F8098" fontSize={11} tickLine={false} axisLine={false} />
+                    <XAxis dataKey="short" stroke="#8496AE" fontSize={11} tickLine={false} axisLine={false} />
                     <YAxis
-                      stroke="#6F8098"
+                      stroke="#8496AE"
                       fontSize={11}
                       domain={[0, 100]}
                       unit="%"
@@ -279,7 +279,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                       label={{
                         value: `Commit Floor ${Math.round(config.commitConfidenceThreshold * 100)}%`,
                         fill: '#36C994',
-                        fontSize: 10,
+                        fontSize: 10.5,
                         position: 'insideTopRight'
                       }}
                     />
@@ -309,7 +309,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
         </div>
       </div>
 
-      {/* Live 6-Point Guardrail Evaluation */}
+      {/* Live Guardrail Evaluation */}
       <Panel
         title="Live Guardrail Evaluation"
         subtitle="Every safety condition verified before authorizing product commitment"
@@ -325,7 +325,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
         }
       >
         {!activeStep ? (
-          <div className="py-10 text-center text-xs text-[#6F8098]">
+          <div className="py-10 text-center text-xs text-[#8A9CB4]">
             No active simulation trace. Launch the Live Simulator to evaluate safety guardrails.
           </div>
         ) : (
@@ -333,7 +333,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
             {activeStep.guardChecks.map((g) => (
               <div
                 key={g.id}
-                className="rounded-[12px] border border-[#202A38] bg-[#0B0F15] px-4 py-3 flex items-start justify-between gap-3"
+                className="rounded-[12px] border border-[#202A38] bg-[#0B0F15] px-4 py-3.5 flex items-start justify-between gap-3"
               >
                 <div className="min-w-0">
                   <div className="text-[13px] font-medium text-[#EDF3FC] flex items-center gap-2">
@@ -344,7 +344,7 @@ export const DecisionEnginePage: React.FC<DecisionEnginePageProps> = ({
                     )}
                     <span className="truncate">{g.label}</span>
                   </div>
-                  <div className="text-[11.5px] text-[#6F8098] mt-1 leading-relaxed">{g.detail}</div>
+                  <div className="text-[12px] text-[#8A9CB4] mt-1 leading-relaxed">{g.detail}</div>
                 </div>
                 <span
                   className={`text-[11px] font-mono-tech font-semibold shrink-0 ${

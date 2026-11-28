@@ -36,15 +36,25 @@ export const Panel: React.FC<PanelProps> = ({
         >
           <div className="min-w-0 flex-1">
             {title && (
-              <h2 className="text-[15px] font-medium text-[#EDF3FC] tracking-[-0.01em] truncate">
+              <h2 className="text-[15.5px] font-semibold text-[#EDF3FC] tracking-[-0.012em] leading-snug">
                 {title}
               </h2>
             )}
             {subtitle && (
-              <p className="text-[12px] text-[#6F8098] mt-0.5 truncate">{subtitle}</p>
+              <p className="text-[12.5px] text-[#8A9CB4] mt-1 leading-snug">{subtitle}</p>
             )}
           </div>
-          {rightSlot && <div className="shrink-0 flex items-center gap-2">{rightSlot}</div>}
+          {rightSlot && (
+            <div
+              className={
+                wrapHeader
+                  ? 'max-w-full min-w-0 flex flex-wrap items-center gap-2'
+                  : 'shrink-0 flex items-center gap-2'
+              }
+            >
+              {rightSlot}
+            </div>
+          )}
         </div>
       )}
       <div className={noPadding ? '' : 'p-5'}>{children}</div>
@@ -76,7 +86,7 @@ export const KpiCard: React.FC<KpiCardProps> = ({
   sparkline
 }) => {
   const valueToneClass = !evaluated
-    ? 'text-[#6F8098]'
+    ? 'text-[#8496AE]'
     : tone === 'green'
       ? 'text-[#36C994]'
       : tone === 'cyan'
@@ -120,31 +130,31 @@ export const KpiCard: React.FC<KpiCardProps> = ({
 
   return (
     <div
-      className={`rounded-[16px] border border-[#202A38] p-5 flex flex-col justify-between transition-all duration-150 hover:border-[#283445] ${
-        featured && evaluated ? 'ax-kpi-highlight border-[#283445]' : 'bg-[#111720]'
+      className={`rounded-[16px] border border-[#202A38] p-5 flex flex-col justify-between transition-colors duration-150 hover:border-[#2C3A4E] ${
+        featured && evaluated ? 'ax-kpi-highlight border-[#2C3A4E]' : 'bg-[#111720]'
       }`}
     >
       <div className="flex items-center justify-between gap-2">
-        <span className="text-[12.5px] font-medium text-[#9FB0C6] truncate">{label}</span>
+        <span className="text-[13px] font-medium text-[#A9BAD0] truncate">{label}</span>
         {delta && evaluated && (
-          <span className="text-[11px] font-mono-tech text-[#8BE7F1]/90 tabular-nums whitespace-nowrap">
+          <span className="text-[11.5px] font-mono-tech text-[#8BE7F1] tabular-nums whitespace-nowrap">
             {delta}
           </span>
         )}
       </div>
 
-      <div className="mt-3 flex items-end justify-between gap-3">
+      <div className="mt-3.5 flex items-end justify-between gap-3">
         <div className="flex items-baseline gap-1.5 min-w-0">
           <span
-            className={`text-[30px] leading-none font-semibold tracking-[-0.02em] tabular-nums ${valueToneClass}`}
+            className={`text-[32px] leading-none font-semibold tracking-[-0.025em] tabular-nums ${valueToneClass}`}
           >
             {evaluated ? value : '—'}
           </span>
           {evaluated && unit && (
-            <span className="text-xs font-mono-tech text-[#6F8098]">{unit}</span>
+            <span className="text-xs font-mono-tech text-[#8A9CB4]">{unit}</span>
           )}
           {!evaluated && (
-            <span className="text-[11px] font-mono-tech text-[#6F8098]">Not evaluated</span>
+            <span className="text-[12px] font-mono-tech text-[#8496AE]">Not evaluated</span>
           )}
         </div>
 
@@ -154,7 +164,7 @@ export const KpiCard: React.FC<KpiCardProps> = ({
             height="22"
             viewBox="0 0 68 22"
             fill="none"
-            className="shrink-0 opacity-85"
+            className="shrink-0 opacity-90"
             aria-hidden="true"
           >
             <path
@@ -168,7 +178,7 @@ export const KpiCard: React.FC<KpiCardProps> = ({
         )}
       </div>
 
-      <p className="mt-3 text-[12px] text-[#6F8098] leading-relaxed">{helper}</p>
+      <p className="mt-3 text-[12.5px] text-[#8A9CB4] leading-relaxed">{helper}</p>
     </div>
   );
 };

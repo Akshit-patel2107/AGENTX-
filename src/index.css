@@ -27,11 +27,11 @@
   --ax-error: #f16d78;
   --ax-info: #79a8ff;
 
-  /* Neutral Text Hierarchy */
+  /* Neutral Text Hierarchy (WCAG AA Dark-Mode Contrast) */
   --ax-text-primary: #edf3fc;
-  --ax-text-secondary: #9fb0c6;
-  --ax-text-muted: #6f8098;
-  --ax-text-disabled: #495668;
+  --ax-text-secondary: #a9bad0;
+  --ax-text-muted: #8496ae;
+  --ax-text-disabled: #60728a;
 
   /* Typography */
   --ax-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -82,9 +82,9 @@
 .ax-hero-atmosphere {
   background-color: #111720;
   background-image:
-    radial-gradient(640px 260px at 88% -10%, rgba(73, 213, 230, 0.09), transparent 68%),
-    radial-gradient(520px 240px at 10% 115%, rgba(140, 123, 255, 0.07), transparent 68%),
-    linear-gradient(180deg, rgba(25, 35, 49, 0.42) 0%, rgba(17, 23, 32, 0.92) 100%);
+    radial-gradient(640px 260px at 88% -10%, rgba(73, 213, 230, 0.08), transparent 68%),
+    radial-gradient(520px 240px at 10% 115%, rgba(140, 123, 255, 0.06), transparent 68%),
+    linear-gradient(180deg, rgba(25, 35, 49, 0.38) 0%, rgba(17, 23, 32, 0.94) 100%);
 }
 
 .ax-kpi-highlight {
@@ -123,7 +123,7 @@
 @keyframes ax-token-arrive {
   0% {
     opacity: 0;
-    transform: translateY(5px);
+    transform: translateY(4px);
   }
   100% {
     opacity: 1;
@@ -142,6 +142,17 @@
   }
 }
 
+@keyframes ax-slot-updated {
+  0% {
+    opacity: 0.65;
+    transform: translateY(3px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @keyframes ax-signal-pulse {
   0%,
   100% {
@@ -149,17 +160,21 @@
     transform: scale(1);
   }
   50% {
-    opacity: 0.4;
-    transform: scale(0.9);
+    opacity: 0.45;
+    transform: scale(0.92);
   }
 }
 
 .animate-token-arrive {
-  animation: ax-token-arrive 180ms var(--ax-ease-out) both;
+  animation: ax-token-arrive 170ms var(--ax-ease-out) both;
 }
 
 .animate-panel-enter {
-  animation: ax-panel-enter 210ms var(--ax-ease-out) both;
+  animation: ax-panel-enter 200ms var(--ax-ease-out) both;
+}
+
+.animate-slot-updated {
+  animation: ax-slot-updated 180ms var(--ax-ease-out) both;
 }
 
 .animate-live-signal {
@@ -188,6 +203,7 @@
 @media (prefers-reduced-motion: reduce) {
   .animate-token-arrive,
   .animate-panel-enter,
+  .animate-slot-updated,
   .animate-live-signal {
     animation: none !important;
     transition: none !important;
