@@ -1,6 +1,6 @@
 # AgentX — Anticipatory Commerce Intelligence
 
-**Techfest IIT Bombay · AgentX Challenge (Rezolve.ai)**
+**Techfest IIT Bombay · AgentX Challenge **
 
 AgentX is a deterministic, low-latency anticipatory commerce intelligence agent that processes shopper queries **one word at a time**, updates structured intent slots, gates catalogue searches by information gain, handles mid-stream corrections and Hinglish code-mixing, and decides at every token whether to **`WAIT`**, **`SEARCH`**, or **`COMMIT`** under a strict 7-point `SafeCommitGuard`.
 
